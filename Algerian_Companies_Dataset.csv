@@ -1,0 +1,1021 @@
+company_id,company_name,wilaya,region,industry,legal_form,founded_year,workers,revenue_dzd,rd_spending_pct,growth_pct,credit_rating,is_exporter,has_website,yrs_on_list
+DZ-0001,SARL agroalimentaire Tipaza 0,Tipaza,Centre,agroalimentaire,sarl,2020,16.0,22816918.0,3.7,44.5,B,No,No,5
+DZ-0002,SARL Services Ouargla 1,Ouargla,Sud,Services,SARL ,1988,63.0,29995488.0,0.8,10.2,C,No,Yes,8
+DZ-0003,SPA Commerce Skikda 2,Skikda,Est,Commerce,Spa,2011,6.0,10779032.0,0.0,7.9,D,No,Yes,8
+DZ-0004,SARL industrie Annaba 3,Annaba,Est,industrie,Sarl,1992,29.0,25617811.0,2.8,24.8,D,No,No,9
+DZ-0005,SARL COMMERCE Alger 4,Alger,Centre,COMMERCE,SARL ,1998,12.0,29167656.0,9.0,46.2,B,No,Yes,2
+DZ-0006,EURL industrie Alger 5,Alger,Centre,industrie,Eurl,1988,22.0,105640593.0,2.3,26.4,A,No,Yes,3
+DZ-0007,SARL industrie Alger 6,Alger,Centre,industrie,SARL,2008,,4047329.0,0.3,24.8,A,No,Yes,1
+DZ-0008,EURL COMMERCE Tlemcen 7,Tlemcen,Ouest,COMMERCE,EURL ,1986,6.0,8591002.0,1.0,16.3,A,No,No,4
+DZ-0009,SARL Agroalimentaire Annaba 8,Annaba,Est,Agroalimentaire ,sarl,1996,38.0,108194895.0,5.1,23.4,A,No,Yes,5
+DZ-0010,SARL services Batna 9,Batna,Est,services,SARL ,1980,23.0,7951054.0,0.7,30.7,A,No,No,1
+DZ-0011,SARL agroalimentaire Alger 10,Alger,Centre,agroalimentaire,SARL,2010,48.0,277189875.0,2.3,26.0,B,No,Yes,8
+DZ-0012,SARL energie Ouargla 11,Ouargla,Sud,energie,SARL,2019,59.0,158529471.0,1.3,31.6,B,No,Yes,2
+DZ-0013,SPA PHARMACEUTIQUE Oran 12,Oran,Ouest,PHARMACEUTIQUE,SPA,2010,94.0,443347764.0,0.6,6.4,C,No,No,1
+DZ-0014,SARL Agroalimentaire Blida 13,Blida,Centre,Agroalimentaire ,SARL,1996,28.0,35358388.0,4.2,41.2,A,Yes,No,2
+DZ-0015,SARL Industrie Alger 14,Alger,Centre,Industrie,SARL,1988,99.0,137682826.0,3.4,29.2,C,No,Yes,5
+DZ-0016,SARL Pharmaceutique Alger 15,Alger,Centre,Pharmaceutique,sarl,1990,8.0,13945849.0,2.7,9.7,C,No,No,9
+DZ-0017,SARL Agroalimentaire Boumerdes 16,Boumerdes,Centre,Agroalimentaire ,Sarl,2010,67.0,734910924.0,0.7,34.2,B,Yes,Yes,9
+DZ-0018,SPA SERVICES Constantine 17,Constantine,Est,SERVICES,SPA,1999,41.0,233351476.0,0.3,20.0,D,No,Yes,2
+DZ-0019,SARL Pharmaceutique Constantine 18,Constantine,Est,Pharmaceutique,SARL,2006,32.0,70534610.0,2.1,27.1,A,No,Yes,2
+DZ-0020,EURL agroalimentaire Boumerdes 19,Boumerdes,Centre,agroalimentaire,EURL ,2007,40.0,97211626.0,2.0,7.5,A,No,Yes,3
+DZ-0021,SNC Industrie Setif 20,Setif,Est,Industrie,snc,2019,9.0,29655188.0,0.5,22.9,B,No,Yes,7
+DZ-0022,EURL BTP / CONSTRUCTION Alger 21,Alger,Centre,BTP / CONSTRUCTION,eurl,2010,7.0,94032780.0,0.1,31.3,A,No,Yes,3
+DZ-0023,SPA Pharmaceutique Boumerdes 22,Boumerdes,Centre,Pharmaceutique,Spa,1994,161.0,433577103.0,0.2,24.7,B,Yes,Yes,1
+DZ-0024,SARL ENERGIE Tipaza 23,Tipaza,Centre,ENERGIE,sarl,1992,20.0,41140343.0,12.3,36.5,B,No,Yes,6
+DZ-0025,SARL Pharmaceutique Constantine 24,Constantine,Est,Pharmaceutique,SARL ,2012,20.0,30245366.0,3.8,39.6,B,No,No,3
+DZ-0026,SARL Services Oran 25,Oran,Ouest,Services,SARL ,1977,7.0,16748887.0,6.4,32.4,A,Yes,No,1
+DZ-0027,EURL Commerce Alger 26,Alger,Centre,Commerce,Eurl,1997,,6198516.0,0.5,4.6,B,No,No,4
+DZ-0028,SNC COMMERCE Constantine 27,Constantine,Est,COMMERCE,SNC,2006,22.0,64871330.0,8.1,33.9,B,No,Yes,1
+DZ-0029,SARL BTP / Construction Annaba 28,Annaba,Est,BTP / Construction,SARL,2019,17.0,10714795.0,0.4,28.9,B,No,Yes,1
+DZ-0030,EURL COMMERCE Alger 29,Alger,Centre,COMMERCE,EURL ,1990,25.0,40244156.0,1.8,17.8,A,No,No,2
+DZ-0031,SARL Agroalimentaire Annaba 30,Annaba,Est,Agroalimentaire ,Sarl,1979,27.0,96354355.0,4.4,31.8,A,No,No,8
+DZ-0032,EURL services Alger 31,Alger,Centre,services,eurl,1978,379.0,1009615224.0,1.1,13.6,A,No,Yes,2
+DZ-0033,SARL Agroalimentaire Alger 32,Alger,Centre,Agroalimentaire,Sarl,1995,17.0,23280197.0,1.4,23.6,A,No,No,2
+DZ-0034,SNC AGROALIMENTAIRE Sidi Bel Abbes 33,Sidi Bel Abbes,Ouest,AGROALIMENTAIRE,snc,2014,139.0,228913400.0,0.3,9.4,C,No,No,8
+DZ-0035,EURL AGROALIMENTAIRE Ouargla 34,Ouargla,Sud,AGROALIMENTAIRE,EURL ,1988,149.0,676345133.0,0.3,19.9,A,No,No,6
+DZ-0036,SARL Industrie Oran 35,Oran,Ouest,Industrie,SARL ,2013,56.0,42162018.0,2.4,32.7,C,No,Yes,4
+DZ-0037,SARL BTP / CONSTRUCTION Boumerdes 36,Boumerdes,Centre,BTP / CONSTRUCTION,SARL,2005,19.0,14371592.0,2.8,25.1,C,No,Yes,3
+DZ-0038,SARL INDUSTRIE Alger 37,Alger,Centre,INDUSTRIE,sarl,1988,5.0,4712508.0,,28.2,A,No,Yes,1
+DZ-0039,SARL Agroalimentaire Batna 38,Batna,Est,Agroalimentaire,Sarl,1980,42.0,82567552.0,2.0,24.4,B,No,Yes,3
+DZ-0040,SARL BTP / CONSTRUCTION Constantine 39,Constantine,Est,BTP / CONSTRUCTION,SARL ,1986,75.0,50228726.0,2.6,21.4,D,No,Yes,9
+DZ-0041,SPA SERVICES Alger 40,Alger,Centre,SERVICES,Spa,1990,168.0,713979818.0,0.0,26.3,C,No,Yes,5
+DZ-0042,EURL COMMERCE Constantine 41,Constantine,Est,COMMERCE,EURL,1991,9.0,8518839.0,,26.0,B,No,No,6
+DZ-0043,SARL BTP / CONSTRUCTION Alger 42,Alger,Centre,BTP / CONSTRUCTION,sarl,2019,19.0,45078836.0,10.5,49.1,C,No,Yes,5
+DZ-0044,SARL services Mostaganem 43,Mostaganem,Ouest,services,sarl,1997,9.0,11228504.0,0.2,23.4,C,No,Yes,1
+DZ-0045,SPA Commerce Blida 44,Blida,Centre,Commerce,spa,1988,12.0,22578507.0,2.8,13.0,B,No,Yes,1
+DZ-0046,EURL Services Setif 45,Setif,Est,Services,EURL ,1981,51.0,28040176.0,0.5,23.4,C,No,No,4
+DZ-0047,SARL Agroalimentaire Boumerdes 46,Boumerdes,Centre,Agroalimentaire ,SARL,2020,12.0,53008331.0,3.2,43.9,B,Yes,No,3
+DZ-0048,EURL AGROALIMENTAIRE Constantine 47,Constantine,Est,AGROALIMENTAIRE,eurl,2006,10.0,9187797.0,3.1,49.1,B,No,Yes,8
+DZ-0049,SARL commerce Annaba 48,Annaba,Est,commerce,SARL ,1989,59.0,49851745.0,0.7,27.1,D,No,No,7
+DZ-0050,SARL agroalimentaire Alger 49,Alger,Centre,agroalimentaire,Sarl,2018,40.0,531964154.0,0.8,27.0,C,Yes,Yes,7
+DZ-0051,SARL commerce Ouargla 50,Ouargla,Sud,commerce,SARL ,1991,36.0,111213773.0,2.7,28.1,B,No,Yes,8
+DZ-0052,SARL SERVICES Oran 51,Oran,Ouest,SERVICES,sarl,2015,12.0,51384122.0,1.2,25.3,A,No,No,7
+DZ-0053,SARL pharmaceutique Sidi Bel Abbes 52,Sidi Bel Abbes,Ouest,pharmaceutique,SARL,2021,102.0,291947903.0,,30.2,B,Yes,Yes,2
+DZ-0054,SPA commerce Tlemcen 53,Tlemcen,Ouest,commerce,spa,2018,25.0,34514545.0,3.3,33.0,C,Yes,Yes,4
+DZ-0055,SPA ENERGIE Annaba 54,Annaba,Est,ENERGIE,spa,2008,336.0,234187181.0,0.4,34.2,C,No,Yes,6
+DZ-0056,EURL BTP / Construction Mostaganem 55,Mostaganem,Ouest,BTP / Construction,EURL ,1979,29.0,45273821.0,4.8,9.6,D,No,Yes,3
+DZ-0057,SARL Industrie Alger 56,Alger,Centre,Industrie,Sarl,2019,2.0,1813229.0,,19.2,C,No,Yes,3
+DZ-0058,SARL BTP / Construction Alger 57,Alger,Centre,BTP / Construction ,sarl,2001,2.0,1902454.0,0.3,31.5,B,No,No,6
+DZ-0059,EURL SERVICES Alger 58,Alger,Centre,SERVICES,Eurl,1997,49.0,27378550.0,3.0,42.0,A,No,Yes,1
+DZ-0060,SARL services Boumerdes 59,Boumerdes,Centre,services,SARL ,2014,103.0,223810385.0,1.8,20.2,B,No,No,1
+DZ-0061,SARL COMMERCE Tizi Ouzou 60,Tizi Ouzou,Centre,COMMERCE,Sarl,1988,10.0,69811884.0,0.9,34.7,C,No,Yes,5
+DZ-0062,SARL Energie Blida 61,Blida,Centre,Energie,SARL ,1989,247.0,765391262.0,1.4,37.6,B,Yes,Yes,1
+DZ-0063,SPA Industrie Oran 62,Oran,Ouest,Industrie,SPA,2017,153.0,278744350.0,0.9,26.2,B,No,Yes,8
+DZ-0064,SARL BTP / Construction Tipaza 63,Tipaza,Centre,BTP / Construction ,Sarl,2007,31.0,59502549.0,0.8,7.3,B,No,Yes,2
+DZ-0065,SARL btp / construction Boumerdes 64,Boumerdes,Centre,btp / construction,Sarl,2005,44.0,7617569.0,0.4,12.6,B,No,Yes,6
+DZ-0066,EURL INDUSTRIE Annaba 65,Annaba,Est,INDUSTRIE,EURL,2009,66.0,93230586.0,1.1,22.2,B,No,Yes,5
+DZ-0067,SARL Agroalimentaire Alger 66,Alger,Centre,Agroalimentaire,Sarl,1991,196.0,124121805.0,0.7,30.3,B,No,Yes,4
+DZ-0068,SARL AGROALIMENTAIRE Oran 67,Oran,Ouest,AGROALIMENTAIRE,SARL,2002,52.0,114808231.0,2.9,38.6,A,Yes,No,1
+DZ-0069,SARL BTP / Construction Alger 68,Alger,Centre,BTP / Construction,sarl,1993,30.0,48313259.0,2.9,28.4,B,Yes,Yes,3
+DZ-0070,SARL btp / construction Adrar 69,Adrar,Sud,btp / construction,SARL ,2020,51.0,50444385.0,1.7,29.4,B,Yes,No,4
+DZ-0071,EURL btp / construction Oran 70,Oran,Ouest,btp / construction,EURL,1997,44.0,95411245.0,3.8,25.1,B,No,No,2
+DZ-0072,SARL AGROALIMENTAIRE Alger 71,Alger,Centre,AGROALIMENTAIRE,Sarl,2006,68.0,146440686.0,4.6,31.9,A,No,Yes,2
+DZ-0073,SARL Agroalimentaire Alger 72,Alger,Centre,Agroalimentaire,SARL,2014,4.0,26727234.0,2.2,28.3,C,No,Yes,2
+DZ-0074,SPA Agroalimentaire Oran 73,Oran,Ouest,Agroalimentaire ,Spa,1987,35.0,120177703.0,2.4,30.4,B,Yes,Yes,1
+DZ-0075,SPA ENERGIE Batna 74,Batna,Est,ENERGIE,spa,1994,41.0,96702547.0,0.8,5.4,C,No,No,2
+DZ-0076,SPA BTP / Construction Skikda 75,Skikda,Est,BTP / Construction,SPA,2009,23.0,21369658.0,5.6,28.7,C,No,Yes,6
+DZ-0077,SARL BTP / Construction Oran 76,Oran,Ouest,BTP / Construction,sarl,1979,58.0,48724460.0,0.1,21.5,B,No,Yes,3
+DZ-0078,SARL INDUSTRIE Alger 77,Alger,Centre,INDUSTRIE,SARL ,1983,203.0,649870964.0,1.1,31.4,B,No,Yes,5
+DZ-0079,SNC AGROALIMENTAIRE Tipaza 78,Tipaza,Centre,AGROALIMENTAIRE,Snc,2003,29.0,48995565.0,,22.4,D,Yes,Yes,1
+DZ-0080,EURL Pharmaceutique Alger 79,Alger,Centre,Pharmaceutique,Eurl,1980,53.0,128287499.0,0.2,21.1,C,No,Yes,8
+DZ-0081,SARL Commerce Tlemcen 80,Tlemcen,Ouest,Commerce,sarl,1999,144.0,624345038.0,0.5,21.2,D,No,No,4
+DZ-0082,SARL agroalimentaire Setif 81,Setif,Est,agroalimentaire,SARL ,2005,29.0,17137589.0,2.2,29.5,C,Yes,Yes,9
+DZ-0083,SARL BTP / Construction Boumerdes 82,Boumerdes,Centre,BTP / Construction,SARL,1996,9.0,54562254.0,2.1,11.6,A,No,No,4
+DZ-0084,SPA commerce Alger 83,Alger,Centre,commerce,SPA,1976,48.0,206684997.0,3.4,32.3,A,No,No,2
+DZ-0085,SARL pharmaceutique Boumerdes 84,Boumerdes,Centre,pharmaceutique,Sarl,2019,2.0,766504.0,4.2,38.6,B,No,Yes,3
+DZ-0086,SARL services Boumerdes 85,Boumerdes,Centre,services,sarl,1979,2.0,26052418.0,0.3,23.8,B,No,Yes,5
+DZ-0087,SARL SERVICES Skikda 86,Skikda,Est,SERVICES,sarl,2001,35.0,89741971.0,0.0,30.2,B,Yes,Yes,6
+DZ-0088,EURL AGROALIMENTAIRE Setif 87,Setif,Est,AGROALIMENTAIRE,EURL,1999,2.0,2704200.0,2.9,11.3,C,No,Yes,7
+DZ-0089,SPA Energie Tlemcen 88,Tlemcen,Ouest,Energie,SPA,1982,6.0,18020296.0,0.9,29.3,B,No,Yes,4
+DZ-0090,SARL agroalimentaire Constantine 89,Constantine,Est,agroalimentaire,SARL,1975,16.0,14513779.0,2.5,32.4,B,No,No,7
+DZ-0091,EURL PHARMACEUTIQUE Alger 90,Alger,Centre,PHARMACEUTIQUE,eurl,1994,11.0,33760362.0,0.4,12.9,C,No,Yes,3
+DZ-0092,SNC INDUSTRIE Batna 91,Batna,Est,INDUSTRIE,SNC,2018,21.0,22069901.0,1.6,42.6,C,Yes,Yes,7
+DZ-0093,SARL SERVICES Oran 92,Oran,Ouest,SERVICES,SARL,1997,83.0,828500697.0,1.8,35.5,B,No,Yes,4
+DZ-0094,SARL SERVICES Annaba 93,Annaba,Est,SERVICES,Sarl,2006,32.0,66573427.0,2.2,21.6,C,Yes,Yes,8
+DZ-0095,SARL AGROALIMENTAIRE Oran 94,Oran,Ouest,AGROALIMENTAIRE,SARL,1985,10.0,33345838.0,1.8,20.5,C,Yes,No,9
+DZ-0096,EURL agroalimentaire Constantine 95,Constantine,Est,agroalimentaire,EURL,2013,109.0,115236351.0,1.7,17.6,B,No,Yes,7
+DZ-0097,EURL agroalimentaire Constantine 96,Constantine,Est,agroalimentaire,EURL ,2021,0.0,19051087.0,1.0,36.1,A,Yes,Yes,8
+DZ-0098,EURL agroalimentaire Tizi Ouzou 97,Tizi Ouzou,Centre,agroalimentaire,eurl,1998,31.0,60850047.0,0.2,30.8,A,No,Yes,8
+DZ-0099,EURL industrie Alger 98,Alger,Centre,industrie,EURL ,1985,5.0,3204147.0,0.2,13.7,B,Yes,No,2
+DZ-0100,SARL BTP / Construction Alger 99,Alger,Centre,BTP / Construction,sarl,2003,32.0,52416172.0,1.4,30.0,B,No,Yes,9
+DZ-0101,SPA agroalimentaire Alger 100,Alger,Centre,agroalimentaire,Spa,2000,17.0,157999464.0,1.1,27.7,D,Yes,No,6
+DZ-0102,SARL ENERGIE Setif 101,Setif,Est,ENERGIE,SARL,1990,81.0,319296525.0,1.8,33.1,C,Yes,Yes,4
+DZ-0103,SARL commerce Boumerdes 102,Boumerdes,Centre,commerce,Sarl,2009,54.0,79066829.0,0.9,28.3,C,No,Yes,5
+DZ-0104,EURL Pharmaceutique Constantine 103,Constantine,Est,Pharmaceutique,eurl,1994,13.0,5778281.0,2.9,12.5,D,No,Yes,5
+DZ-0105,EURL ENERGIE Mostaganem 104,Mostaganem,Ouest,ENERGIE,EURL ,2020,10.0,10186686.0,5.0,30.3,C,No,Yes,7
+DZ-0106,SARL Agroalimentaire Blida 105,Blida,Centre,Agroalimentaire ,SARL ,1977,17.0,10941070.0,0.9,25.2,B,No,Yes,9
+DZ-0107,SPA BTP / Construction Tizi Ouzou 106,Tizi Ouzou,Centre,BTP / Construction ,Spa,1975,193.0,87459272.0,0.5,40.8,A,Yes,Yes,7
+DZ-0108,SPA industrie Skikda 107,Skikda,Est,industrie,spa,2021,146.0,542706668.0,0.3,25.8,C,No,Yes,9
+DZ-0109,SARL industrie Blida 108,Blida,Centre,industrie,Sarl,1975,8.0,16673838.0,2.4,32.3,B,Yes,Yes,4
+DZ-0110,SNC agroalimentaire Alger 109,Alger,Centre,agroalimentaire,Snc,1991,,491820417.0,1.5,17.7,B,No,Yes,4
+DZ-0111,SARL COMMERCE Boumerdes 110,Boumerdes,Centre,COMMERCE,SARL,1976,4.0,3570374.0,0.5,12.5,B,No,Yes,6
+DZ-0112,SARL AGROALIMENTAIRE Alger 111,Alger,Centre,AGROALIMENTAIRE,Sarl,2003,15.0,29687168.0,2.6,9.6,D,No,No,8
+DZ-0113,SARL Agroalimentaire Mostaganem 112,Mostaganem,Ouest,Agroalimentaire,SARL,1994,9.0,5849607.0,0.4,21.0,B,No,Yes,9
+DZ-0114,SPA SERVICES Oran 113,Oran,Ouest,SERVICES,SPA,1980,80.0,98555258.0,2.0,43.1,C,Yes,Yes,1
+DZ-0115,EURL SERVICES Setif 114,Setif,Est,SERVICES,EURL ,1982,6.0,9959839.0,1.9,21.1,B,No,Yes,1
+DZ-0116,SARL services Tlemcen 115,Tlemcen,Ouest,services,SARL,2003,39.0,57301564.0,3.3,26.1,C,No,No,8
+DZ-0117,SARL AGROALIMENTAIRE Oran 116,Oran,Ouest,AGROALIMENTAIRE,SARL,2022,25.0,51738272.0,0.1,31.6,A,No,No,7
+DZ-0118,EURL commerce Alger 117,Alger,Centre,commerce,EURL ,2007,20.0,86272368.0,5.5,26.2,C,Yes,Yes,9
+DZ-0119,SARL BTP / CONSTRUCTION Tlemcen 118,Tlemcen,Ouest,BTP / CONSTRUCTION,Sarl,1977,,610681846.0,3.0,23.9,A,No,Yes,3
+DZ-0120,SPA AGROALIMENTAIRE Annaba 119,Annaba,Est,AGROALIMENTAIRE,spa,2009,170.0,182148122.0,0.6,25.8,C,No,No,5
+DZ-0121,SPA Commerce Oran 120,Oran,Ouest,Commerce,spa,1979,21.0,40639016.0,0.5,24.6,A,No,No,3
+DZ-0122,SARL Pharmaceutique Tlemcen 121,Tlemcen,Ouest,Pharmaceutique,sarl,2001,17.0,63623308.0,1.4,7.1,B,No,No,5
+DZ-0123,SNC COMMERCE Boumerdes 122,Boumerdes,Centre,COMMERCE,Snc,2018,5.0,22703442.0,4.3,33.9,B,No,No,1
+DZ-0124,SARL Commerce Alger 123,Alger,Centre,Commerce,SARL,1986,24.0,28039604.0,4.6,20.3,B,No,No,4
+DZ-0125,SNC industrie Blida 124,Blida,Centre,industrie,snc,1994,210.0,733720772.0,1.8,20.8,A,No,No,6
+DZ-0126,EURL services Tizi Ouzou 125,Tizi Ouzou,Centre,services,Eurl,2019,21.0,54267694.0,4.9,36.7,B,No,Yes,2
+DZ-0127,EURL Agroalimentaire Oran 126,Oran,Ouest,Agroalimentaire ,EURL,1994,55.0,46480429.0,0.0,38.5,C,Yes,Yes,7
+DZ-0128,SARL btp / construction Tlemcen 127,Tlemcen,Ouest,btp / construction,SARL ,1983,5.0,18803701.0,0.1,23.2,C,Yes,Yes,8
+DZ-0129,SPA BTP / Construction Alger 128,Alger,Centre,BTP / Construction,spa,2013,15.0,33574747.0,6.1,42.5,A,No,No,1
+DZ-0130,SARL BTP / Construction Constantine 129,Constantine,Est,BTP / Construction ,SARL,1978,41.0,20185187.0,3.7,8.4,C,No,No,4
+DZ-0131,SARL Industrie Tizi Ouzou 130,Tizi Ouzou,Centre,Industrie,sarl,1993,28.0,43886691.0,1.5,29.0,A,No,Yes,4
+DZ-0132,SARL services Blida 131,Blida,Centre,services,sarl,2012,61.0,124867021.0,3.5,31.4,B,Yes,Yes,5
+DZ-0133,EURL AGROALIMENTAIRE Alger 132,Alger,Centre,AGROALIMENTAIRE,eurl,2001,13.0,15875535.0,7.8,36.5,B,No,Yes,4
+DZ-0134,SARL Agroalimentaire Boumerdes 133,Boumerdes,Centre,Agroalimentaire,SARL,2019,4.0,21186550.0,3.7,34.7,B,Yes,Yes,9
+DZ-0135,EURL INDUSTRIE Sidi Bel Abbes 134,Sidi Bel Abbes,Ouest,INDUSTRIE,Eurl,2017,84.0,458005427.0,4.6,22.1,B,No,Yes,7
+DZ-0136,SPA Agroalimentaire Boumerdes 135,Boumerdes,Centre,Agroalimentaire,SPA,1987,9.0,13140800.0,3.6,15.0,D,No,Yes,2
+DZ-0137,SARL commerce Constantine 136,Constantine,Est,commerce,sarl,1987,43.0,57507142.0,0.5,11.8,B,Yes,No,1
+DZ-0138,EURL services Batna 137,Batna,Est,services,EURL,1996,40.0,71405947.0,4.5,26.6,A,Yes,Yes,9
+DZ-0139,SARL SERVICES Tipaza 138,Tipaza,Centre,SERVICES,SARL ,2002,4.0,6757948.0,0.5,29.5,B,No,Yes,1
+DZ-0140,SPA services Ghardaia 139,Ghardaia,Sud,services,Spa,2021,78.0,96273852.0,5.6,30.1,C,No,Yes,6
+DZ-0141,SPA Commerce Ouargla 140,Ouargla,Sud,Commerce,SPA,2019,13.0,1326311.0,1.5,31.2,B,No,Yes,2
+DZ-0142,SARL BTP / CONSTRUCTION Blida 141,Blida,Centre,BTP / CONSTRUCTION,SARL ,1996,26.0,209858917.0,2.8,36.0,C,No,No,4
+DZ-0143,EURL INDUSTRIE Constantine 142,Constantine,Est,INDUSTRIE,Eurl,2017,17.0,33718180.0,1.7,22.0,D,No,Yes,6
+DZ-0144,SARL SERVICES Boumerdes 143,Boumerdes,Centre,SERVICES,SARL ,1993,146.0,250998754.0,0.2,29.0,D,Yes,Yes,5
+DZ-0145,SARL btp / construction Boumerdes 144,Boumerdes,Centre,btp / construction,Sarl,1982,108.0,277759595.0,0.9,20.9,C,No,Yes,6
+DZ-0146,SPA Commerce Alger 145,Alger,Centre,Commerce,SPA,1982,3.0,5579257.0,,59.0,A,No,Yes,3
+DZ-0147,SARL Commerce Annaba 146,Annaba,Est,Commerce,SARL ,2016,294.0,413152401.0,8.1,10.2,C,No,Yes,5
+DZ-0148,SARL Industrie Constantine 147,Constantine,Est,Industrie,sarl,2000,12.0,10642754.0,1.0,22.7,A,No,Yes,2
+DZ-0149,SARL Commerce Alger 148,Alger,Centre,Commerce,SARL ,2022,248.0,112959344.0,14.0,52.6,C,Yes,Yes,7
+DZ-0150,SPA Commerce Blida 149,Blida,Centre,Commerce,Spa,2000,19.0,12748649.0,4.7,21.9,C,No,Yes,3
+DZ-0151,SARL industrie Mostaganem 150,Mostaganem,Ouest,industrie,SARL,1997,17.0,13795791.0,2.4,29.2,C,No,Yes,1
+DZ-0152,SARL Commerce Blida 151,Blida,Centre,Commerce,Sarl,2017,19.0,63412826.0,0.1,26.9,B,No,Yes,8
+DZ-0153,EURL Industrie Alger 152,Alger,Centre,Industrie,EURL ,1987,16.0,56643468.0,5.8,36.7,B,No,Yes,8
+DZ-0154,SPA industrie Constantine 153,Constantine,Est,industrie,spa,2002,394.0,385831624.0,2.0,9.9,D,No,No,3
+DZ-0155,SARL Services Adrar 154,Adrar,Sud,Services,SARL,1983,23.0,5414391.0,5.1,28.7,A,No,No,7
+DZ-0156,SARL INDUSTRIE Blida 155,Blida,Centre,INDUSTRIE,SARL,1994,18.0,35951031.0,4.5,33.0,B,No,Yes,9
+DZ-0157,SARL Agroalimentaire Setif 156,Setif,Est,Agroalimentaire ,SARL ,1993,27.0,38209819.0,4.5,30.2,B,No,Yes,8
+DZ-0158,SARL Commerce Oran 157,Oran,Ouest,Commerce,SARL,2022,8.0,11099732.0,3.0,27.8,D,No,Yes,3
+DZ-0159,SARL Commerce Blida 158,Blida,Centre,Commerce,sarl,2013,142.0,604902011.0,0.9,39.9,A,No,Yes,2
+DZ-0160,EURL AGROALIMENTAIRE Skikda 159,Skikda,Est,AGROALIMENTAIRE,Eurl,1986,5.0,11076763.0,1.0,12.9,A,No,Yes,7
+DZ-0161,EURL COMMERCE Tipaza 160,Tipaza,Centre,COMMERCE,EURL,1989,12.0,10894874.0,0.9,29.2,A,Yes,No,7
+DZ-0162,EURL Agroalimentaire Setif 161,Setif,Est,Agroalimentaire ,EURL ,2005,69.0,52115662.0,0.1,19.9,A,Yes,No,9
+DZ-0163,SARL BTP / Construction Setif 162,Setif,Est,BTP / Construction ,Sarl,1988,26.0,41783307.0,2.2,26.7,D,No,Yes,5
+DZ-0164,SPA INDUSTRIE Annaba 163,Annaba,Est,INDUSTRIE,Spa,1985,45.0,43207830.0,3.0,16.9,C,No,Yes,4
+DZ-0165,SARL Agroalimentaire Alger 164,Alger,Centre,Agroalimentaire ,sarl,2000,132.0,246996277.0,4.8,4.7,C,No,No,8
+DZ-0166,SNC COMMERCE Oran 165,Oran,Ouest,COMMERCE,SNC,2016,74.0,333441744.0,0.4,33.9,B,No,Yes,4
+DZ-0167,EURL Commerce Boumerdes 166,Boumerdes,Centre,Commerce,EURL ,2001,29.0,19067005.0,2.0,27.7,C,Yes,Yes,4
+DZ-0168,SARL SERVICES Alger 167,Alger,Centre,SERVICES,Sarl,1985,244.0,518988235.0,,24.4,A,No,No,2
+DZ-0169,EURL AGROALIMENTAIRE Alger 168,Alger,Centre,AGROALIMENTAIRE,EURL ,2012,12.0,49473446.0,0.2,34.7,B,No,No,1
+DZ-0170,SARL BTP / CONSTRUCTION Annaba 169,Annaba,Est,BTP / CONSTRUCTION,SARL,2008,22.0,40714408.0,0.1,25.5,B,No,No,4
+DZ-0171,EURL SERVICES Setif 170,Setif,Est,SERVICES,EURL,2017,,84758665.0,3.2,40.0,A,Yes,Yes,7
+DZ-0172,SARL ENERGIE Alger 171,Alger,Centre,ENERGIE,sarl,1993,22.0,34664424.0,0.2,28.6,B,Yes,Yes,9
+DZ-0173,SARL industrie Constantine 172,Constantine,Est,industrie,SARL,1980,8.0,18184934.0,3.2,16.4,B,No,Yes,9
+DZ-0174,SPA BTP / Construction Blida 173,Blida,Centre,BTP / Construction ,SPA,2020,4.0,11284293.0,0.7,34.4,A,Yes,Yes,1
+DZ-0175,SARL industrie Setif 174,Setif,Est,industrie,SARL ,2012,39.0,48932859.0,5.3,56.2,A,Yes,Yes,5
+DZ-0176,SPA Services Alger 175,Alger,Centre,Services,Spa,2023,12.0,116972271.0,4.2,29.2,C,Yes,No,7
+DZ-0177,SARL industrie Batna 176,Batna,Est,industrie,sarl,2016,200.0,629465441.0,7.9,34.4,A,No,No,7
+DZ-0178,EURL Agroalimentaire Tizi Ouzou 177,Tizi Ouzou,Centre,Agroalimentaire,EURL ,2002,23.0,129330618.0,5.4,36.6,D,No,Yes,6
+DZ-0179,EURL industrie Sidi Bel Abbes 178,Sidi Bel Abbes,Ouest,industrie,EURL,1975,19.0,88743269.0,6.8,19.3,A,No,Yes,4
+DZ-0180,SARL services Alger 179,Alger,Centre,services,Sarl,2009,82.0,211249543.0,4.9,34.4,C,No,Yes,3
+DZ-0181,SARL Energie Tipaza 180,Tipaza,Centre,Energie,SARL ,2014,38.0,228310636.0,3.0,11.7,C,No,No,9
+DZ-0182,SARL BTP / CONSTRUCTION Alger 181,Alger,Centre,BTP / CONSTRUCTION,sarl,1982,20.0,46088040.0,0.5,25.8,D,Yes,Yes,4
+DZ-0183,SARL Industrie Mostaganem 182,Mostaganem,Ouest,Industrie,sarl,2021,12.0,13270929.0,0.8,22.7,C,No,No,8
+DZ-0184,SARL pharmaceutique Tlemcen 183,Tlemcen,Ouest,pharmaceutique,Sarl,1981,1371.0,2750781981.0,0.6,27.5,B,No,Yes,1
+DZ-0185,EURL AGROALIMENTAIRE Blida 184,Blida,Centre,AGROALIMENTAIRE,Eurl,1985,37.0,32801486.0,2.3,17.2,B,No,Yes,7
+DZ-0186,SPA pharmaceutique Setif 185,Setif,Est,pharmaceutique,Spa,2013,81.0,29891529.0,1.8,21.1,B,No,No,6
+DZ-0187,SPA Industrie Oran 186,Oran,Ouest,Industrie,Spa,1978,8.0,8019669.0,5.0,40.3,A,Yes,Yes,1
+DZ-0188,EURL agroalimentaire Annaba 187,Annaba,Est,agroalimentaire,Eurl,1999,13.0,27323415.0,7.6,32.1,A,No,Yes,4
+DZ-0189,EURL BTP / Construction Constantine 188,Constantine,Est,BTP / Construction,EURL,1986,251.0,1163842383.0,1.3,24.3,C,No,No,5
+DZ-0190,EURL Industrie Blida 189,Blida,Centre,Industrie,EURL,2000,114.0,114008445.0,1.8,33.6,B,Yes,Yes,8
+DZ-0191,SARL AGROALIMENTAIRE Alger 190,Alger,Centre,AGROALIMENTAIRE,SARL ,2012,41.0,182398065.0,8.9,33.7,B,No,Yes,4
+DZ-0192,SPA SERVICES Tlemcen 191,Tlemcen,Ouest,SERVICES,spa,2020,16.0,12043580.0,0.8,21.2,D,No,Yes,3
+DZ-0193,EURL BTP / Construction Mostaganem 192,Mostaganem,Ouest,BTP / Construction ,EURL,1986,19.0,18052974.0,3.9,24.9,C,No,Yes,2
+DZ-0194,EURL Services Setif 193,Setif,Est,Services,EURL,2017,12.0,75847244.0,0.6,20.3,C,No,No,4
+DZ-0195,SARL Agroalimentaire Boumerdes 194,Boumerdes,Centre,Agroalimentaire ,SARL,2011,7.0,14418274.0,2.9,34.7,C,Yes,No,4
+DZ-0196,SARL commerce Tipaza 195,Tipaza,Centre,commerce,SARL ,2020,68.0,117342803.0,0.7,29.6,A,Yes,No,5
+DZ-0197,SARL Energie Skikda 196,Skikda,Est,Energie,Sarl,1998,44.0,105309440.0,5.4,31.3,B,Yes,Yes,7
+DZ-0198,SPA Energie Tlemcen 197,Tlemcen,Ouest,Energie,spa,1990,55.0,41541795.0,2.1,28.1,D,No,Yes,9
+DZ-0199,SARL industrie Tlemcen 198,Tlemcen,Ouest,industrie,sarl,1987,17.0,25868455.0,0.5,20.0,D,Yes,Yes,2
+DZ-0200,SARL agroalimentaire Oran 199,Oran,Ouest,agroalimentaire,sarl,1999,32.0,63583517.0,0.6,15.0,C,No,No,5
+DZ-0201,SNC industrie Setif 200,Setif,Est,industrie,snc,1978,15.0,79650188.0,1.7,8.6,B,Yes,Yes,9
+DZ-0202,SARL Agroalimentaire Alger 201,Alger,Centre,Agroalimentaire ,SARL,1985,11.0,5731923.0,8.1,17.9,C,No,No,3
+DZ-0203,SARL agroalimentaire Alger 202,Alger,Centre,agroalimentaire,SARL,2006,154.0,1251169880.0,3.7,22.4,A,No,No,1
+DZ-0204,SARL BTP / Construction Tlemcen 203,Tlemcen,Ouest,BTP / Construction,SARL ,2023,28.0,50248252.0,1.7,28.4,A,No,Yes,2
+DZ-0205,EURL Services Annaba 204,Annaba,Est,Services,Eurl,1981,43.0,35066440.0,1.0,17.3,B,No,Yes,6
+DZ-0206,SPA INDUSTRIE Alger 205,Alger,Centre,INDUSTRIE,spa,2020,62.0,43742320.0,2.0,38.0,B,No,Yes,5
+DZ-0207,SARL Industrie Alger 206,Alger,Centre,Industrie,SARL ,1985,,69076418.0,3.4,16.9,B,No,No,1
+DZ-0208,SPA BTP / CONSTRUCTION Setif 207,Setif,Est,BTP / CONSTRUCTION,SPA,2002,32.0,21594913.0,3.8,24.0,B,No,Yes,1
+DZ-0209,SARL BTP / Construction Alger 208,Alger,Centre,BTP / Construction ,SARL,2015,7.0,8866683.0,1.0,28.4,A,No,No,4
+DZ-0210,SPA ENERGIE Alger 209,Alger,Centre,ENERGIE,Spa,1997,9.0,14611247.0,125.0,19.3,B,No,Yes,4
+DZ-0211,EURL BTP / Construction Annaba 210,Annaba,Est,BTP / Construction ,Eurl,2019,9.0,44551891.0,2.7,37.4,C,No,No,6
+DZ-0212,SPA services Batna 211,Batna,Est,services,Spa,1997,48.0,214960270.0,8.0,37.8,C,No,Yes,6
+DZ-0213,SARL Agroalimentaire Setif 212,Setif,Est,Agroalimentaire,SARL ,2002,27.0,32006288.0,6.7,26.2,A,No,Yes,6
+DZ-0214,SNC COMMERCE Blida 213,Blida,Centre,COMMERCE,SNC,2017,9.0,15052852.0,3.9,36.6,B,No,No,1
+DZ-0215,EURL industrie Batna 214,Batna,Est,industrie,EURL,2021,46.0,25452728.0,3.2,35.5,C,No,No,9
+DZ-0216,SARL AGROALIMENTAIRE Blida 215,Blida,Centre,AGROALIMENTAIRE,Sarl,2000,45.0,17459353.0,0.8,16.6,B,No,Yes,7
+DZ-0217,SPA AGROALIMENTAIRE Boumerdes 216,Boumerdes,Centre,AGROALIMENTAIRE,spa,1999,11.0,8159173.0,4.7,22.4,B,Yes,No,7
+DZ-0218,SARL Industrie Skikda 217,Skikda,Est,Industrie,Sarl,2003,24.0,116865203.0,1.4,18.5,B,No,No,7
+DZ-0219,SPA industrie Setif 218,Setif,Est,industrie,Spa,1993,45.0,166536834.0,0.8,8.3,D,No,Yes,2
+DZ-0220,SARL BTP / Construction Oran 219,Oran,Ouest,BTP / Construction ,Sarl,2007,10.0,26945695.0,1.2,23.5,A,No,Yes,2
+DZ-0221,EURL PHARMACEUTIQUE Setif 220,Setif,Est,PHARMACEUTIQUE,EURL ,2010,46.0,28418242.0,4.5,29.9,B,Yes,No,6
+DZ-0222,SARL AGROALIMENTAIRE Annaba 221,Annaba,Est,AGROALIMENTAIRE,Sarl,1988,34.0,38149868.0,0.4,27.5,B,No,Yes,7
+DZ-0223,SARL BTP / Construction Alger 222,Alger,Centre,BTP / Construction ,SARL,1988,8.0,7985873.0,1.5,25.4,B,No,Yes,3
+DZ-0224,SARL pharmaceutique Tipaza 223,Tipaza,Centre,pharmaceutique,sarl,2009,31.0,53821766.0,1.7,31.0,A,Yes,No,4
+DZ-0225,SARL btp / construction Blida 224,Blida,Centre,btp / construction,Sarl,2004,37.0,61078780.0,0.1,24.1,A,No,Yes,3
+DZ-0226,SARL INDUSTRIE Blida 225,Blida,Centre,INDUSTRIE,SARL ,2002,12.0,10674211.0,0.5,15.2,B,No,Yes,7
+DZ-0227,SARL btp / construction Ghardaia 226,Ghardaia,Sud,btp / construction,sarl,1991,13.0,34083461.0,4.4,24.9,D,No,No,7
+DZ-0228,EURL BTP / CONSTRUCTION Tizi Ouzou 227,Tizi Ouzou,Centre,BTP / CONSTRUCTION,EURL ,1977,8.0,19050400.0,4.4,33.6,C,Yes,Yes,4
+DZ-0229,SARL energie Tlemcen 228,Tlemcen,Ouest,energie,sarl,1990,15.0,16601303.0,0.9,18.4,C,Yes,No,7
+DZ-0230,SARL BTP / Construction Setif 229,Setif,Est,BTP / Construction ,sarl,2020,24.0,60701353.0,5.2,19.2,C,No,No,5
+DZ-0231,EURL commerce Oran 230,Oran,Ouest,commerce,Eurl,2004,13.0,63362176.0,3.7,44.7,A,No,Yes,1
+DZ-0232,SARL agroalimentaire Constantine 231,Constantine,Est,agroalimentaire,SARL,2003,5.0,31074140.0,1.4,26.4,C,No,Yes,4
+DZ-0233,SPA Agroalimentaire Annaba 232,Annaba,Est,Agroalimentaire,Spa,2019,12.0,35230980.0,3.4,39.9,B,Yes,Yes,7
+DZ-0234,SPA Agroalimentaire Constantine 233,Constantine,Est,Agroalimentaire ,spa,1989,16.0,45882901.0,8.1,41.3,B,Yes,Yes,2
+DZ-0235,EURL INDUSTRIE Alger 234,Alger,Centre,INDUSTRIE,eurl,2020,60.0,98172180.0,1.5,13.9,C,No,No,2
+DZ-0236,EURL BTP / CONSTRUCTION Skikda 235,Skikda,Est,BTP / CONSTRUCTION,EURL,1999,47.0,212386422.0,0.7,34.9,C,No,Yes,1
+DZ-0237,SPA COMMERCE Boumerdes 236,Boumerdes,Centre,COMMERCE,Spa,2012,62.0,52213583.0,7.1,29.3,C,No,Yes,2
+DZ-0238,SARL SERVICES Alger 237,Alger,Centre,SERVICES,SARL ,2016,11.0,45307149.0,2.3,39.0,A,No,Yes,8
+DZ-0239,SARL Energie Setif 238,Setif,Est,Energie,sarl,2021,29.0,45681869.0,0.3,39.9,D,Yes,Yes,8
+DZ-0240,SARL agroalimentaire Alger 239,Alger,Centre,agroalimentaire,SARL,2012,2.0,13070870.0,2.1,24.7,D,No,Yes,8
+DZ-0241,EURL commerce Sidi Bel Abbes 240,Sidi Bel Abbes,Ouest,commerce,EURL ,1997,39.0,123793668.0,1.7,16.9,B,No,Yes,1
+DZ-0242,SARL INDUSTRIE Ouargla 241,Ouargla,Sud,INDUSTRIE,sarl,1999,48.0,90143015.0,4.8,12.9,A,No,Yes,1
+DZ-0243,EURL industrie Mostaganem 242,Mostaganem,Ouest,industrie,EURL ,2016,17.0,27896819.0,1.9,31.6,A,No,Yes,4
+DZ-0244,SNC COMMERCE Tipaza 243,Tipaza,Centre,COMMERCE,SNC,1981,34.0,102651551.0,0.7,19.7,D,No,Yes,6
+DZ-0245,SPA INDUSTRIE Alger 244,Alger,Centre,INDUSTRIE,SPA,1996,5.0,14521450.0,2.8,22.9,B,No,Yes,8
+DZ-0246,SARL Services Mostaganem 245,Mostaganem,Ouest,Services,SARL ,1991,10.0,14416886.0,2.0,23.4,B,No,No,2
+DZ-0247,SARL Agroalimentaire Tizi Ouzou 246,Tizi Ouzou,Centre,Agroalimentaire,Sarl,1992,57.0,121633122.0,0.7,27.8,B,No,Yes,3
+DZ-0248,SPA Agroalimentaire Ouargla 247,Ouargla,Sud,Agroalimentaire,spa,2023,43.0,174653084.0,2.1,38.7,B,No,Yes,6
+DZ-0249,EURL PHARMACEUTIQUE Ouargla 248,Ouargla,Sud,PHARMACEUTIQUE,Eurl,2015,16.0,10658878.0,4.3,27.8,C,No,Yes,4
+DZ-0250,SARL services Oran 249,Oran,Ouest,services,sarl,1984,60.0,212626388.0,0.1,22.1,B,No,Yes,2
+DZ-0251,SARL Commerce Boumerdes 250,Boumerdes,Centre,Commerce,SARL ,1984,29.0,87248200.0,2.5,18.9,D,No,Yes,7
+DZ-0252,SPA services Tizi Ouzou 251,Tizi Ouzou,Centre,services,Spa,1981,14.0,71726821.0,1.1,17.5,C,No,No,4
+DZ-0253,EURL Agroalimentaire Oran 252,Oran,Ouest,Agroalimentaire,eurl,2022,20.0,22369507.0,0.9,22.5,C,No,Yes,8
+DZ-0254,SPA Agroalimentaire Boumerdes 253,Boumerdes,Centre,Agroalimentaire ,Spa,2012,15.0,29877704.0,1.2,20.3,B,No,No,8
+DZ-0255,SPA Industrie Alger 254,Alger,Centre,Industrie,SPA,2001,7.0,16353702.0,1.0,30.0,A,Yes,Yes,7
+DZ-0256,EURL btp / construction Annaba 255,Annaba,Est,btp / construction,eurl,2007,98.0,350897492.0,4.5,32.5,B,No,Yes,9
+DZ-0257,SARL Agroalimentaire Sidi Bel Abbes 256,Sidi Bel Abbes,Ouest,Agroalimentaire,sarl,1975,13.0,36333215.0,0.8,15.2,B,No,Yes,4
+DZ-0258,SARL Services Batna 257,Batna,Est,Services,SARL ,2018,10.0,7355369.0,3.3,30.3,A,No,Yes,7
+DZ-0259,SARL AGROALIMENTAIRE Annaba 258,Annaba,Est,AGROALIMENTAIRE,SARL ,2008,5.0,12512931.0,0.2,35.7,D,No,Yes,1
+DZ-0260,SARL services Alger 259,Alger,Centre,services,SARL,1978,1.0,9853951.0,7.6,37.7,B,No,Yes,4
+DZ-0261,EURL BTP / Construction Setif 260,Setif,Est,BTP / Construction,Eurl,1991,53.0,171432125.0,2.4,26.1,A,Yes,Yes,2
+DZ-0262,EURL COMMERCE Biskra 261,Biskra,Sud,COMMERCE,EURL ,1978,59.0,433748313.0,3.1,34.6,A,No,Yes,9
+DZ-0263,SPA BTP / Construction Alger 262,Alger,Centre,BTP / Construction,spa,2017,91.0,415631084.0,0.9,33.4,B,No,Yes,5
+DZ-0264,SARL SERVICES Constantine 263,Constantine,Est,SERVICES,SARL ,2000,21.0,123832944.0,1.3,20.5,D,No,Yes,3
+DZ-0265,EURL agroalimentaire Tlemcen 264,Tlemcen,Ouest,agroalimentaire,eurl,1978,17.0,43192968.0,0.6,16.5,B,No,Yes,4
+DZ-0266,EURL agroalimentaire Skikda 265,Skikda,Est,agroalimentaire,EURL ,1975,14.0,42141073.0,6.7,24.0,B,Yes,No,6
+DZ-0267,EURL BTP / Construction Batna 266,Batna,Est,BTP / Construction ,Eurl,1981,16.0,38919382.0,1.7,19.7,C,No,No,1
+DZ-0268,EURL SERVICES Batna 267,Batna,Est,SERVICES,EURL,2004,84.0,167131167.0,2.5,26.6,B,Yes,Yes,7
+DZ-0269,SARL SERVICES Tipaza 268,Tipaza,Centre,SERVICES,Sarl,1983,24.0,86168033.0,3.3,37.4,A,No,Yes,8
+DZ-0270,SARL BTP / Construction Boumerdes 269,Boumerdes,Centre,BTP / Construction ,SARL ,2009,37.0,48356749.0,1.2,41.1,A,No,Yes,7
+DZ-0271,SARL INDUSTRIE Oran 270,Oran,Ouest,INDUSTRIE,SARL ,1982,15.0,134403369.0,3.2,22.0,B,No,No,7
+DZ-0272,SARL commerce Oran 271,Oran,Ouest,commerce,SARL ,1998,105.0,99091079.0,2.8,44.4,A,Yes,Yes,9
+DZ-0273,SARL Industrie Tlemcen 272,Tlemcen,Ouest,Industrie,Sarl,1993,3.0,11384038.0,3.1,28.1,A,Yes,No,4
+DZ-0274,EURL agroalimentaire Mostaganem 273,Mostaganem,Ouest,agroalimentaire,EURL ,2010,6.0,35844353.0,1.7,20.1,C,No,Yes,7
+DZ-0275,SNC SERVICES Constantine 274,Constantine,Est,SERVICES,Snc,2017,37.0,63695247.0,1.2,45.0,A,Yes,Yes,9
+DZ-0276,EURL AGROALIMENTAIRE Constantine 275,Constantine,Est,AGROALIMENTAIRE,eurl,2001,168.0,136738668.0,0.6,35.8,C,No,Yes,5
+DZ-0277,EURL agroalimentaire Oran 276,Oran,Ouest,agroalimentaire,EURL,2006,19.0,94950157.0,4.4,44.1,C,No,Yes,2
+DZ-0278,SARL ENERGIE Setif 277,Setif,Est,ENERGIE,SARL,1988,10.0,23331183.0,2.3,24.9,B,No,No,5
+DZ-0279,EURL Agroalimentaire Batna 278,Batna,Est,Agroalimentaire ,Eurl,1992,74.0,281239718.0,1.5,32.2,B,No,Yes,4
+DZ-0280,SARL services Oran 279,Oran,Ouest,services,sarl,2002,35.0,63578402.0,7.2,38.7,A,No,Yes,8
+DZ-0281,SARL SERVICES Tlemcen 280,Tlemcen,Ouest,SERVICES,Sarl,2003,101.0,800430497.0,0.1,34.0,C,No,Yes,5
+DZ-0282,SARL Industrie Boumerdes 281,Boumerdes,Centre,Industrie,sarl,1990,6.0,2187244.0,4.7,32.4,B,No,Yes,9
+DZ-0283,SARL Services Tipaza 282,Tipaza,Centre,Services,SARL ,2009,93.0,249143983.0,15.1,48.2,C,No,Yes,9
+DZ-0284,SARL Agroalimentaire Alger 283,Alger,Centre,Agroalimentaire ,sarl,2021,4.0,23200722.0,,32.8,A,Yes,Yes,3
+DZ-0285,SARL btp / construction Annaba 284,Annaba,Est,btp / construction,sarl,2005,18.0,38827643.0,4.2,23.7,D,No,Yes,6
+DZ-0286,SARL services Alger 285,Alger,Centre,services,sarl,1978,39.0,98488328.0,1.2,36.9,A,Yes,Yes,6
+DZ-0287,SNC Agroalimentaire Constantine 286,Constantine,Est,Agroalimentaire,SNC,2011,30.0,42033939.0,0.7,34.5,B,Yes,No,4
+DZ-0288,SARL BTP / CONSTRUCTION Annaba 287,Annaba,Est,BTP / CONSTRUCTION,sarl,1991,79.0,159252039.0,3.3,34.6,B,No,Yes,3
+DZ-0289,SARL AGROALIMENTAIRE Boumerdes 288,Boumerdes,Centre,AGROALIMENTAIRE,SARL ,2013,3.0,1561452.0,0.9,31.2,A,No,Yes,1
+DZ-0290,SARL Agroalimentaire Annaba 289,Annaba,Est,Agroalimentaire ,SARL ,2022,29.0,32363790.0,0.5,23.4,B,No,Yes,7
+DZ-0291,EURL BTP / Construction Alger 290,Alger,Centre,BTP / Construction ,EURL ,2020,92.0,97210032.0,3.9,26.0,C,No,No,5
+DZ-0292,SARL Agroalimentaire Alger 291,Alger,Centre,Agroalimentaire ,sarl,2000,26.0,88048269.0,0.9,23.7,C,No,Yes,7
+DZ-0293,SARL services Oran 292,Oran,Ouest,services,Sarl,2022,7.0,8787267.0,6.1,34.8,C,No,Yes,1
+DZ-0294,SARL Industrie Tipaza 293,Tipaza,Centre,Industrie,Sarl,2013,74.0,95066257.0,4.6,21.0,B,No,No,8
+DZ-0295,SARL commerce Alger 294,Alger,Centre,commerce,SARL ,2015,12.0,17585196.0,4.7,30.5,B,No,Yes,3
+DZ-0296,SARL agroalimentaire Constantine 295,Constantine,Est,agroalimentaire,SARL,1978,10.0,10893418.0,3.7,29.2,A,Yes,No,7
+DZ-0297,SARL AGROALIMENTAIRE Oran 296,Oran,Ouest,AGROALIMENTAIRE,Sarl,2004,9.0,22129949.0,5.3,13.8,B,No,Yes,3
+DZ-0298,SARL AGROALIMENTAIRE Blida 297,Blida,Centre,AGROALIMENTAIRE,sarl,2004,20.0,53641708.0,4.1,44.4,A,Yes,Yes,3
+DZ-0299,SARL INDUSTRIE Setif 298,Setif,Est,INDUSTRIE,Sarl,1996,30.0,115088533.0,2.3,24.7,B,No,No,9
+DZ-0300,SARL Industrie Alger 299,Alger,Centre,Industrie,SARL ,1985,6.0,20054408.0,,22.2,B,No,No,2
+DZ-0301,SPA Agroalimentaire Alger 300,Alger,Centre,Agroalimentaire,SPA,1976,8.0,24683554.0,5.5,23.6,B,No,Yes,4
+DZ-0302,EURL PHARMACEUTIQUE Annaba 301,Annaba,Est,PHARMACEUTIQUE,Eurl,2018,11.0,16763603.0,4.6,34.2,B,No,No,6
+DZ-0303,SARL AGROALIMENTAIRE Annaba 302,Annaba,Est,AGROALIMENTAIRE,Sarl,1986,9.0,13029695.0,1.6,12.9,D,No,Yes,3
+DZ-0304,SARL Services Setif 303,Setif,Est,Services,SARL ,2004,26.0,25677553.0,0.1,16.6,B,No,No,7
+DZ-0305,SPA Industrie Skikda 304,Skikda,Est,Industrie,SPA,2010,37.0,36017769.0,2.5,29.3,D,No,Yes,7
+DZ-0306,SARL Commerce Ghardaia 305,Ghardaia,Sud,Commerce,SARL,1992,31.0,71800093.0,0.1,24.0,C,No,Yes,5
+DZ-0307,SARL Industrie Constantine 306,Constantine,Est,Industrie,SARL ,2000,31.0,34568533.0,6.5,23.8,B,Yes,No,3
+DZ-0308,EURL COMMERCE Boumerdes 307,Boumerdes,Centre,COMMERCE,eurl,1981,154.0,988413716.0,8.2,40.9,B,No,No,2
+DZ-0309,SARL BTP / Construction Oran 308,Oran,Ouest,BTP / Construction ,Sarl,1975,39.0,75042186.0,0.5,18.0,A,No,Yes,4
+DZ-0310,SARL Commerce Blida 309,Blida,Centre,Commerce,sarl,2000,58.0,382238416.0,2.8,24.5,C,No,Yes,4
+DZ-0311,SARL AGROALIMENTAIRE Constantine 310,Constantine,Est,AGROALIMENTAIRE,Sarl,1997,16.0,50123593.0,0.2,38.5,B,No,Yes,8
+DZ-0312,SPA commerce Alger 311,Alger,Centre,commerce,Spa,2000,,73464831.0,3.3,7.2,D,No,Yes,8
+DZ-0313,SARL services Alger 312,Alger,Centre,services,sarl,2019,15.0,28301157.0,1.1,15.3,B,No,Yes,5
+DZ-0314,EURL Commerce Ouargla 313,Ouargla,Sud,Commerce,EURL ,1980,39.0,20272985.0,2.9,26.3,C,No,Yes,6
+DZ-0315,SNC services Oran 314,Oran,Ouest,services,Snc,1980,5.0,11545175.0,1.2,0.9,C,No,Yes,8
+DZ-0316,SARL industrie Batna 315,Batna,Est,industrie,SARL ,2018,29.0,33220613.0,0.4,8.1,B,No,No,1
+DZ-0317,SARL services Tizi Ouzou 316,Tizi Ouzou,Centre,services,Sarl,1982,8.0,6508862.0,1.3,33.0,B,No,Yes,5
+DZ-0318,SARL Industrie Alger 317,Alger,Centre,Industrie,SARL ,1998,69.0,462345919.0,0.3,21.5,B,No,Yes,4
+DZ-0319,SARL Agroalimentaire Alger 318,Alger,Centre,Agroalimentaire,Sarl,1996,64.0,289409523.0,2.2,44.4,B,No,Yes,4
+DZ-0320,SARL Agroalimentaire Blida 319,Blida,Centre,Agroalimentaire ,SARL ,1993,15.0,66351796.0,0.1,18.0,A,No,Yes,2
+DZ-0321,SPA Agroalimentaire Annaba 320,Annaba,Est,Agroalimentaire ,SPA,2011,234.0,867399434.0,1.9,23.6,C,No,Yes,1
+DZ-0322,EURL Agroalimentaire Batna 321,Batna,Est,Agroalimentaire ,eurl,1992,18.0,13289177.0,5.4,34.4,B,No,Yes,6
+DZ-0323,EURL commerce Setif 322,Setif,Est,commerce,EURL,2005,4.0,5756906.0,4.5,26.2,D,No,No,7
+DZ-0324,SARL Agroalimentaire Blida 323,Blida,Centre,Agroalimentaire ,sarl,2011,10.0,15111735.0,5.4,24.8,C,No,No,5
+DZ-0325,SPA ENERGIE Ouargla 324,Ouargla,Sud,ENERGIE,spa,2004,8.0,4039582.0,6.4,24.3,B,No,No,8
+DZ-0326,SNC BTP / CONSTRUCTION Skikda 325,Skikda,Est,BTP / CONSTRUCTION,Snc,2016,37.0,46983970.0,0.3,20.9,D,No,No,9
+DZ-0327,SPA Agroalimentaire Annaba 326,Annaba,Est,Agroalimentaire,spa,2007,6.0,7685770.0,0.3,33.7,B,No,No,2
+DZ-0328,SARL Commerce Setif 327,Setif,Est,Commerce,SARL,1984,14.0,30702557.0,2.0,24.9,C,No,No,4
+DZ-0329,EURL Industrie Tizi Ouzou 328,Tizi Ouzou,Centre,Industrie,EURL,2011,35.0,526234844.0,5.6,28.1,B,No,Yes,9
+DZ-0330,SARL services Blida 329,Blida,Centre,services,SARL ,1986,29.0,56546779.0,9.2,25.8,B,No,Yes,5
+DZ-0331,SARL SERVICES Tipaza 330,Tipaza,Centre,SERVICES,SARL,2004,24.0,52654665.0,0.1,19.9,B,No,Yes,3
+DZ-0332,SARL Industrie Skikda 331,Skikda,Est,Industrie,SARL ,2001,28.0,45446042.0,1.1,21.0,B,Yes,Yes,6
+DZ-0333,EURL Agroalimentaire Alger 332,Alger,Centre,Agroalimentaire,eurl,2013,16.0,57239743.0,0.6,28.6,B,No,Yes,3
+DZ-0334,EURL energie Alger 333,Alger,Centre,energie,EURL,1983,4.0,3359023.0,3.5,37.9,B,Yes,Yes,5
+DZ-0335,SARL ENERGIE Alger 334,Alger,Centre,ENERGIE,sarl,1995,16.0,144590869.0,2.6,23.0,B,No,No,3
+DZ-0336,SARL industrie Alger 335,Alger,Centre,industrie,SARL,1986,41.0,73606559.0,0.3,31.8,D,No,Yes,6
+DZ-0337,SARL Agroalimentaire Oran 336,Oran,Ouest,Agroalimentaire ,SARL,2003,21.0,30351927.0,1.7,41.4,B,No,Yes,5
+DZ-0338,SARL Industrie Batna 337,Batna,Est,Industrie,SARL ,2007,38.0,163711423.0,2.9,28.2,B,No,No,9
+DZ-0339,SARL Agroalimentaire Constantine 338,Constantine,Est,Agroalimentaire ,sarl,2017,13.0,12637906.0,3.8,35.0,C,No,Yes,3
+DZ-0340,SARL AGROALIMENTAIRE Alger 339,Alger,Centre,AGROALIMENTAIRE,SARL,1989,73.0,257327520.0,0.1,13.5,C,No,Yes,6
+DZ-0341,EURL btp / construction Constantine 340,Constantine,Est,btp / construction,Eurl,1976,1.0,6102054.0,5.5,19.9,D,No,Yes,8
+DZ-0342,SARL Services Constantine 341,Constantine,Est,Services,sarl,2013,29.0,47404211.0,2.1,35.9,B,No,No,7
+DZ-0343,SARL COMMERCE Alger 342,Alger,Centre,COMMERCE,sarl,2018,108.0,1106430072.0,4.2,30.4,A,No,Yes,6
+DZ-0344,SARL INDUSTRIE Constantine 343,Constantine,Est,INDUSTRIE,sarl,1992,-5.0,421622241.0,4.1,40.4,B,No,Yes,2
+DZ-0345,SPA industrie Tizi Ouzou 344,Tizi Ouzou,Centre,industrie,Spa,1977,19.0,63706324.0,0.5,30.8,B,No,Yes,7
+DZ-0346,EURL BTP / Construction Setif 345,Setif,Est,BTP / Construction ,eurl,1981,6.0,35479007.0,0.3,25.8,C,No,Yes,8
+DZ-0347,EURL BTP / Construction Setif 346,Setif,Est,BTP / Construction,EURL,2017,110.0,803966637.0,3.2,21.8,B,No,Yes,1
+DZ-0348,SARL BTP / Construction Alger 347,Alger,Centre,BTP / Construction,SARL,1992,23.0,56230249.0,0.4,13.0,D,No,No,9
+DZ-0349,EURL Energie Tipaza 348,Tipaza,Centre,Energie,EURL ,2018,,78770317.0,4.7,34.7,B,No,No,4
+DZ-0350,SARL Agroalimentaire Setif 349,Setif,Est,Agroalimentaire,SARL,2012,9.0,54531974.0,3.2,14.0,D,No,No,8
+DZ-0351,EURL Commerce Constantine 350,Constantine,Est,Commerce,eurl,2011,6.0,4696418.0,4.6,29.4,A,No,No,7
+DZ-0352,SPA SERVICES Oran 351,Oran,Ouest,SERVICES,SPA,2007,46.0,22863207.0,0.9,30.4,C,No,Yes,7
+DZ-0353,EURL BTP / CONSTRUCTION Setif 352,Setif,Est,BTP / CONSTRUCTION,eurl,2018,51.0,96570367.0,1.0,15.6,D,No,No,2
+DZ-0354,SPA Industrie Alger 353,Alger,Centre,Industrie,SPA,2005,31.0,15114939.0,2.8,22.1,D,Yes,Yes,1
+DZ-0355,EURL services Alger 354,Alger,Centre,services,Eurl,1985,11.0,16965615.0,0.1,12.2,A,Yes,No,4
+DZ-0356,SARL commerce Setif 355,Setif,Est,commerce,SARL ,1978,8.0,20397856.0,3.2,24.7,A,No,Yes,2
+DZ-0357,SPA PHARMACEUTIQUE Alger 356,Alger,Centre,PHARMACEUTIQUE,Spa,1992,0.0,7951943.0,4.5,32.6,C,No,Yes,8
+DZ-0358,SARL BTP / Construction Annaba 357,Annaba,Est,BTP / Construction,Sarl,1978,13.0,23015419.0,1.3,18.5,A,No,Yes,7
+DZ-0359,SARL btp / construction Sidi Bel Abbes 358,Sidi Bel Abbes,Ouest,btp / construction,SARL ,2023,,7117793.0,3.6,35.2,A,No,Yes,8
+DZ-0360,SARL Services Annaba 359,Annaba,Est,Services,Sarl,2008,4.0,14899068.0,0.5,27.3,A,No,Yes,6
+DZ-0361,SARL PHARMACEUTIQUE Tizi Ouzou 360,Tizi Ouzou,Centre,PHARMACEUTIQUE,sarl,2003,50.0,42340402.0,1.0,17.6,B,No,No,1
+DZ-0362,SARL agroalimentaire Setif 361,Setif,Est,agroalimentaire,SARL,1998,6.0,2212067.0,9.2,42.2,B,No,Yes,9
+DZ-0363,SARL Services Constantine 362,Constantine,Est,Services,SARL ,1996,72.0,120938789.0,10.7,52.6,A,No,Yes,6
+DZ-0364,SARL industrie Annaba 363,Annaba,Est,industrie,Sarl,1976,38.0,156662145.0,1.8,30.3,A,No,No,1
+DZ-0365,EURL industrie Sidi Bel Abbes 364,Sidi Bel Abbes,Ouest,industrie,eurl,2018,,71859628.0,6.8,35.0,B,Yes,Yes,1
+DZ-0366,SARL AGROALIMENTAIRE Tizi Ouzou 365,Tizi Ouzou,Centre,AGROALIMENTAIRE,SARL ,1980,153.0,119472922.0,1.8,36.3,B,No,No,8
+DZ-0367,SARL Industrie Ouargla 366,Ouargla,Sud,Industrie,Sarl,2016,6.0,12907515.0,0.9,38.7,A,No,Yes,6
+DZ-0368,EURL pharmaceutique Mostaganem 367,Mostaganem,Ouest,pharmaceutique,EURL ,1999,64.0,180190656.0,0.8,18.4,B,No,No,8
+DZ-0369,SARL AGROALIMENTAIRE Alger 368,Alger,Centre,AGROALIMENTAIRE,Sarl,1995,18.0,38363809.0,6.6,20.7,D,No,Yes,8
+DZ-0370,EURL Agroalimentaire Alger 369,Alger,Centre,Agroalimentaire,EURL ,1990,415.0,665874067.0,0.5,27.8,D,No,Yes,8
+DZ-0371,EURL Energie Alger 370,Alger,Centre,Energie,eurl,2005,16.0,46801212.0,2.2,29.5,D,Yes,Yes,7
+DZ-0372,SPA agroalimentaire Alger 371,Alger,Centre,agroalimentaire,spa,1988,14.0,6908864.0,2.0,16.0,C,No,Yes,7
+DZ-0373,EURL Commerce Alger 372,Alger,Centre,Commerce,EURL,2013,39.0,37821842.0,3.4,31.1,B,Yes,No,4
+DZ-0374,SARL services Batna 373,Batna,Est,services,SARL ,2002,19.0,13260132.0,1.7,21.3,C,No,Yes,9
+DZ-0375,EURL Agroalimentaire Alger 374,Alger,Centre,Agroalimentaire,EURL,2006,11.0,64141643.0,0.8,20.0,B,No,Yes,2
+DZ-0376,SARL COMMERCE Boumerdes 375,Boumerdes,Centre,COMMERCE,SARL ,2002,8.0,28037877.0,0.5,33.8,B,No,Yes,9
+DZ-0377,SARL BTP / Construction Oran 376,Oran,Ouest,BTP / Construction ,Sarl,2023,122.0,280510320.0,2.4,33.8,B,No,No,3
+DZ-0378,EURL services Alger 377,Alger,Centre,services,Eurl,1983,7.0,4348810.0,3.2,37.7,B,Yes,Yes,2
+DZ-0379,SARL BTP / Construction Oran 378,Oran,Ouest,BTP / Construction ,SARL,2019,31.0,111474390.0,2.1,33.2,B,No,No,4
+DZ-0380,EURL services Boumerdes 379,Boumerdes,Centre,services,EURL ,1996,78.0,468919155.0,3.4,28.4,A,Yes,Yes,5
+DZ-0381,SPA Agroalimentaire Alger 380,Alger,Centre,Agroalimentaire,SPA,2006,83.0,259959497.0,0.4,18.8,C,No,Yes,2
+DZ-0382,SPA BTP / Construction Batna 381,Batna,Est,BTP / Construction,spa,1979,13.0,25060599.0,5.4,42.2,A,No,Yes,1
+DZ-0383,SPA energie Setif 382,Setif,Est,energie,SPA,1997,20.0,65732675.0,2.2,24.3,B,No,No,5
+DZ-0384,SARL BTP / Construction Tlemcen 383,Tlemcen,Ouest,BTP / Construction ,SARL,1979,16.0,39464876.0,0.3,9.2,A,No,No,9
+DZ-0385,SARL Industrie Skikda 384,Skikda,Est,Industrie,Sarl,2016,5.0,20796576.0,1.5,30.7,B,No,Yes,5
+DZ-0386,EURL btp / construction Oran 385,Oran,Ouest,btp / construction,EURL,2006,,179760892.0,4.7,39.0,A,No,Yes,9
+DZ-0387,SARL Industrie Boumerdes 386,Boumerdes,Centre,Industrie,SARL ,1984,26.0,43195380.0,5.7,29.9,D,Yes,No,6
+DZ-0388,EURL AGROALIMENTAIRE Alger 387,Alger,Centre,AGROALIMENTAIRE,Eurl,2013,120.0,140255825.0,0.8,20.2,B,No,Yes,3
+DZ-0389,EURL ENERGIE Skikda 388,Skikda,Est,ENERGIE,EURL,1989,10.0,14399827.0,3.1,41.9,B,No,Yes,4
+DZ-0390,EURL SERVICES Oran 389,Oran,Ouest,SERVICES,eurl,1981,81.0,246563327.0,0.3,10.3,B,No,Yes,4
+DZ-0391,SARL AGROALIMENTAIRE Biskra 390,Biskra,Sud,AGROALIMENTAIRE,SARL,2003,88.0,132990079.0,0.1,26.2,B,No,Yes,1
+DZ-0392,SARL AGROALIMENTAIRE Tizi Ouzou 391,Tizi Ouzou,Centre,AGROALIMENTAIRE,SARL,2021,26.0,28280211.0,2.1,41.8,C,No,Yes,3
+DZ-0393,SARL Agroalimentaire Tipaza 392,Tipaza,Centre,Agroalimentaire,SARL,1977,2.0,3962495.0,3.0,29.6,B,No,Yes,3
+DZ-0394,SARL SERVICES Oran 393,Oran,Ouest,SERVICES,Sarl,1993,14.0,67323699.0,4.0,32.7,C,No,Yes,1
+DZ-0395,SPA BTP / Construction Tipaza 394,Tipaza,Centre,BTP / Construction,spa,1984,175.0,386588906.0,1.0,6.6,D,No,No,9
+DZ-0396,SARL COMMERCE Sidi Bel Abbes 395,Sidi Bel Abbes,Ouest,COMMERCE,SARL,2002,34.0,54048164.0,0.0,25.3,C,No,Yes,1
+DZ-0397,SARL BTP / CONSTRUCTION Oran 396,Oran,Ouest,BTP / CONSTRUCTION,SARL ,2003,53.0,135792338.0,1.6,20.8,C,No,No,9
+DZ-0398,SARL Agroalimentaire Tizi Ouzou 397,Tizi Ouzou,Centre,Agroalimentaire ,SARL ,1989,22.0,46654214.0,0.0,16.6,A,No,Yes,1
+DZ-0399,EURL SERVICES Skikda 398,Skikda,Est,SERVICES,Eurl,2009,19.0,8020645.0,0.2,34.8,B,Yes,No,2
+DZ-0400,EURL industrie Skikda 399,Skikda,Est,industrie,eurl,1980,3.0,10386522.0,1.0,16.4,B,No,Yes,2
+DZ-0401,SARL AGROALIMENTAIRE Alger 400,Alger,Centre,AGROALIMENTAIRE,Sarl,1986,59.0,162064376.0,1.4,12.7,C,No,No,6
+DZ-0402,SARL AGROALIMENTAIRE Mostaganem 401,Mostaganem,Ouest,AGROALIMENTAIRE,SARL ,2021,80.0,160686219.0,0.8,29.8,C,No,Yes,7
+DZ-0403,SARL AGROALIMENTAIRE Constantine 402,Constantine,Est,AGROALIMENTAIRE,SARL ,2012,9.0,41745822.0,2.2,27.0,C,Yes,No,1
+DZ-0404,SARL industrie Oran 403,Oran,Ouest,industrie,SARL ,1987,20.0,104649975.0,0.1,21.8,C,No,Yes,3
+DZ-0405,EURL industrie Boumerdes 404,Boumerdes,Centre,industrie,Eurl,2003,17.0,63861566.0,0.4,31.5,A,Yes,Yes,2
+DZ-0406,EURL SERVICES Tlemcen 405,Tlemcen,Ouest,SERVICES,eurl,1993,39.0,39166055.0,3.0,37.6,A,No,No,8
+DZ-0407,SARL Commerce Tizi Ouzou 406,Tizi Ouzou,Centre,Commerce,SARL,1977,13.0,13421661.0,0.4,19.4,B,Yes,Yes,9
+DZ-0408,SARL COMMERCE Alger 407,Alger,Centre,COMMERCE,Sarl,1982,68.0,329595314.0,2.6,16.5,D,No,Yes,2
+DZ-0409,SNC services Mostaganem 408,Mostaganem,Ouest,services,Snc,1982,27.0,11923928.0,0.1,20.0,C,No,No,2
+DZ-0410,SARL COMMERCE Alger 409,Alger,Centre,COMMERCE,SARL ,1994,1.0,1760172.0,1.3,20.0,C,Yes,Yes,9
+DZ-0411,EURL agroalimentaire Boumerdes 410,Boumerdes,Centre,agroalimentaire,EURL,2021,40.0,112756378.0,0.5,17.7,C,No,Yes,4
+DZ-0412,SARL agroalimentaire Ouargla 411,Ouargla,Sud,agroalimentaire,SARL,1978,73.0,35681156.0,0.3,16.9,C,No,No,5
+DZ-0413,SARL BTP / CONSTRUCTION Ouargla 412,Ouargla,Sud,BTP / CONSTRUCTION,sarl,1995,7.0,16741224.0,2.1,28.5,D,No,Yes,9
+DZ-0414,SARL AGROALIMENTAIRE Annaba 413,Annaba,Est,AGROALIMENTAIRE,SARL ,1977,38.0,161679966.0,-2.5,36.2,C,Yes,No,6
+DZ-0415,SARL services Setif 414,Setif,Est,services,sarl,2019,184.0,111159304.0,0.1,28.5,B,No,Yes,9
+DZ-0416,SNC pharmaceutique Constantine 415,Constantine,Est,pharmaceutique,snc,1982,28.0,209187320.0,1.4,12.4,C,No,No,9
+DZ-0417,SARL AGROALIMENTAIRE Boumerdes 416,Boumerdes,Centre,AGROALIMENTAIRE,SARL,1997,86.0,76018192.0,3.1,32.7,A,No,Yes,7
+DZ-0418,SARL agroalimentaire Boumerdes 417,Boumerdes,Centre,agroalimentaire,Sarl,1990,15.0,47102621.0,1.6,28.7,C,Yes,No,9
+DZ-0419,SARL SERVICES Setif 418,Setif,Est,SERVICES,Sarl,1987,24.0,44507875.0,4.1,29.8,B,No,Yes,5
+DZ-0420,SARL pharmaceutique Skikda 419,Skikda,Est,pharmaceutique,sarl,1977,20.0,41922984.0,0.5,34.3,A,No,Yes,5
+DZ-0421,SARL BTP / Construction Oran 420,Oran,Ouest,BTP / Construction,SARL,2022,16.0,11362086.0,8.0,27.0,C,No,Yes,8
+DZ-0422,SARL Services Oran 421,Oran,Ouest,Services,SARL ,1983,21.0,114135946.0,1.2,18.1,B,No,Yes,4
+DZ-0423,EURL agroalimentaire Alger 422,Alger,Centre,agroalimentaire,Eurl,1988,4.0,10293273.0,1.0,24.4,D,No,No,9
+DZ-0424,SARL Agroalimentaire Constantine 423,Constantine,Est,Agroalimentaire,sarl,1987,17.0,123269736.0,5.2,13.8,B,No,No,7
+DZ-0425,SARL ENERGIE Alger 424,Alger,Centre,ENERGIE,Sarl,1981,107.0,77585806.0,2.1,20.1,B,No,Yes,7
+DZ-0426,SPA Energie Annaba 425,Annaba,Est,Energie,Spa,1989,8.0,13721216.0,1.8,15.9,B,No,No,3
+DZ-0427,SARL agroalimentaire Constantine 426,Constantine,Est,agroalimentaire,SARL ,1981,8.0,18756763.0,3.2,15.7,A,No,Yes,4
+DZ-0428,SNC pharmaceutique Tlemcen 427,Tlemcen,Ouest,pharmaceutique,SNC,2012,26.0,54103155.0,2.2,27.7,B,No,Yes,7
+DZ-0429,SARL INDUSTRIE Tipaza 428,Tipaza,Centre,INDUSTRIE,SARL ,2008,28.0,94643976.0,0.4,32.4,B,No,Yes,5
+DZ-0430,SPA commerce Alger 429,Alger,Centre,commerce,SPA,2015,37.0,62819939.0,2.8,34.1,A,No,Yes,3
+DZ-0431,EURL SERVICES Alger 430,Alger,Centre,SERVICES,Eurl,1996,22.0,238210023.0,0.4,31.0,B,No,Yes,1
+DZ-0432,SPA Services Oran 431,Oran,Ouest,Services,spa,1998,27.0,55268336.0,4.1,37.9,A,No,No,7
+DZ-0433,SNC Services Setif 432,Setif,Est,Services,SNC,2023,17.0,3354757.0,11.4,36.3,C,No,Yes,6
+DZ-0434,SARL INDUSTRIE Alger 433,Alger,Centre,INDUSTRIE,Sarl,2011,6.0,12725524.0,1.2,48.0,A,No,No,7
+DZ-0435,SNC AGROALIMENTAIRE Alger 434,Alger,Centre,AGROALIMENTAIRE,SNC,2018,23.0,125105183.0,1.5,26.5,B,No,Yes,2
+DZ-0436,SARL agroalimentaire Batna 435,Batna,Est,agroalimentaire,SARL,1975,54.0,51153382.0,0.1,13.4,C,No,No,4
+DZ-0437,SARL BTP / Construction Alger 436,Alger,Centre,BTP / Construction,SARL,1984,43.0,38717257.0,0.0,16.7,B,No,Yes,2
+DZ-0438,SARL INDUSTRIE Oran 437,Oran,Ouest,INDUSTRIE,Sarl,2017,4.0,4049009.0,6.4,34.3,D,No,Yes,8
+DZ-0439,SARL Agroalimentaire Batna 438,Batna,Est,Agroalimentaire,sarl,1990,32.0,26817211.0,0.3,18.8,C,No,Yes,7
+DZ-0440,SARL INDUSTRIE Alger 439,Alger,Centre,INDUSTRIE,sarl,2020,9.0,12160496.0,1.5,22.9,C,No,No,1
+DZ-0441,EURL Energie Alger 440,Alger,Centre,Energie,eurl,1982,113.0,463735822.0,4.2,27.9,A,No,Yes,2
+DZ-0442,SARL Agroalimentaire Adrar 441,Adrar,Sud,Agroalimentaire ,SARL,2023,35.0,235309975.0,5.5,27.0,C,No,No,2
+DZ-0443,EURL industrie Tipaza 442,Tipaza,Centre,industrie,Eurl,1999,66.0,18816684.0,1.8,25.5,C,No,Yes,4
+DZ-0444,SPA BTP / Construction Tipaza 443,Tipaza,Centre,BTP / Construction,SPA,1986,25.0,36620257.0,2.1,18.1,B,No,No,3
+DZ-0445,SARL Commerce Oran 444,Oran,Ouest,Commerce,sarl,1999,23.0,58098628.0,2.8,27.2,A,No,Yes,1
+DZ-0446,SARL Agroalimentaire Sidi Bel Abbes 445,Sidi Bel Abbes,Ouest,Agroalimentaire,sarl,1991,127.0,296136122.0,8.1,46.7,B,Yes,Yes,2
+DZ-0447,SARL Industrie Adrar 446,Adrar,Sud,Industrie,Sarl,2000,72.0,652693270.0,2.3,27.7,C,Yes,Yes,9
+DZ-0448,SARL Commerce Skikda 447,Skikda,Est,Commerce,SARL,2020,28.0,11113258.0,2.0,33.2,B,No,Yes,1
+DZ-0449,SARL pharmaceutique Tipaza 448,Tipaza,Centre,pharmaceutique,SARL ,2022,20.0,4997664.0,0.0,18.4,C,No,Yes,9
+DZ-0450,SARL INDUSTRIE Alger 449,Alger,Centre,INDUSTRIE,SARL ,1988,4.0,41287254.0,0.2,23.6,A,Yes,No,7
+DZ-0451,SARL Services Oran 450,Oran,Ouest,Services,sarl,2015,35.0,126796629.0,2.2,13.8,C,No,No,2
+DZ-0452,SNC services Annaba 451,Annaba,Est,services,Snc,2010,21.0,26361764.0,6.9,45.9,B,No,No,2
+DZ-0453,EURL Commerce Tizi Ouzou 452,Tizi Ouzou,Centre,Commerce,EURL,1997,45.0,102353341.0,5.0,43.8,A,No,Yes,5
+DZ-0454,SARL Services Mostaganem 453,Mostaganem,Ouest,Services,SARL,2017,63.0,151744512.0,10.1,44.2,B,No,Yes,5
+DZ-0455,EURL AGROALIMENTAIRE Alger 454,Alger,Centre,AGROALIMENTAIRE,eurl,1980,95.0,116973768.0,1.9,43.7,A,No,Yes,4
+DZ-0456,SARL Pharmaceutique Constantine 455,Constantine,Est,Pharmaceutique,sarl,2021,36.0,79952370.0,3.9,46.2,A,Yes,Yes,3
+DZ-0457,SARL industrie Alger 456,Alger,Centre,industrie,SARL,1979,8.0,21068556.0,4.6,22.2,B,No,No,4
+DZ-0458,EURL industrie Constantine 457,Constantine,Est,industrie,EURL,2017,2.0,19886892.0,2.6,33.4,B,No,Yes,4
+DZ-0459,SARL AGROALIMENTAIRE Alger 458,Alger,Centre,AGROALIMENTAIRE,sarl,1999,10.0,42855565.0,1.0,28.2,D,No,No,2
+DZ-0460,SARL Industrie Alger 459,Alger,Centre,Industrie,SARL,1992,106.0,845042607.0,1.6,15.9,C,No,Yes,5
+DZ-0461,SNC BTP / CONSTRUCTION Alger 460,Alger,Centre,BTP / CONSTRUCTION,snc,1987,182.0,123179044.0,4.9,15.8,B,No,No,5
+DZ-0462,SPA Industrie Setif 461,Setif,Est,Industrie,SPA,2017,19.0,28536119.0,0.9,34.1,A,No,Yes,5
+DZ-0463,EURL Agroalimentaire Skikda 462,Skikda,Est,Agroalimentaire,eurl,1988,5.0,12033867.0,6.4,22.4,B,No,No,1
+DZ-0464,EURL Industrie Annaba 463,Annaba,Est,Industrie,Eurl,2002,12.0,5116730.0,0.7,5.3,C,No,Yes,6
+DZ-0465,EURL ENERGIE Ouargla 464,Ouargla,Sud,ENERGIE,eurl,1992,86.0,438923092.0,3.5,14.3,B,No,No,2
+DZ-0466,SARL Agroalimentaire Tipaza 465,Tipaza,Centre,Agroalimentaire,sarl,2002,13.0,43086366.0,2.5,24.6,A,No,No,7
+DZ-0467,SARL energie Boumerdes 466,Boumerdes,Centre,energie,Sarl,2001,47.0,69471058.0,3.5,34.5,B,Yes,Yes,4
+DZ-0468,SARL BTP / Construction Tlemcen 467,Tlemcen,Ouest,BTP / Construction,SARL ,2006,30.0,51368202.0,1.4,25.5,C,No,Yes,5
+DZ-0469,SARL commerce Blida 468,Blida,Centre,commerce,SARL,2021,54.0,291945459.0,6.7,57.0,B,Yes,Yes,5
+DZ-0470,SARL Commerce Ouargla 469,Ouargla,Sud,Commerce,Sarl,1983,,189926302.0,2.5,21.0,C,No,Yes,5
+DZ-0471,SARL services Alger 470,Alger,Centre,services,sarl,2014,,262430248.0,0.9,35.2,B,Yes,Yes,2
+DZ-0472,SNC industrie Ouargla 471,Ouargla,Sud,industrie,SNC,2006,29.0,47000314.0,2.5,18.1,A,No,Yes,5
+DZ-0473,SPA Commerce Alger 472,Alger,Centre,Commerce,Spa,1994,205.0,744189914.0,0.8,29.6,B,Yes,Yes,3
+DZ-0474,EURL BTP / Construction Tlemcen 473,Tlemcen,Ouest,BTP / Construction,EURL,2002,36.0,76509869.0,0.9,30.3,B,Yes,No,4
+DZ-0475,SARL BTP / CONSTRUCTION Constantine 474,Constantine,Est,BTP / CONSTRUCTION,SARL,2007,10.0,118348021.0,1.3,18.9,A,No,Yes,2
+DZ-0476,SPA INDUSTRIE Biskra 475,Biskra,Sud,INDUSTRIE,Spa,1978,52.0,50694593.0,4.8,22.2,A,No,Yes,4
+DZ-0477,SARL Commerce Alger 476,Alger,Centre,Commerce,SARL,2020,40.0,50136175.0,1.7,37.7,A,Yes,No,9
+DZ-0478,EURL INDUSTRIE Annaba 477,Annaba,Est,INDUSTRIE,EURL ,2008,17.0,10102697.0,2.8,28.9,A,Yes,No,8
+DZ-0479,SARL Commerce Ouargla 478,Ouargla,Sud,Commerce,Sarl,2022,14.0,11543714.0,1.2,33.7,B,Yes,Yes,3
+DZ-0480,EURL BTP / Construction Constantine 479,Constantine,Est,BTP / Construction ,EURL ,1977,18.0,63140581.0,0.8,21.6,D,No,Yes,1
+DZ-0481,SARL Commerce Setif 480,Setif,Est,Commerce,sarl,2000,14.0,99850861.0,7.7,50.3,B,No,Yes,1
+DZ-0482,SPA Agroalimentaire Batna 481,Batna,Est,Agroalimentaire,SPA,1982,18.0,69133948.0,2.3,24.5,B,Yes,No,6
+DZ-0483,SPA Services Constantine 482,Constantine,Est,Services,spa,1980,10.0,19742256.0,,40.6,B,No,No,3
+DZ-0484,SARL AGROALIMENTAIRE Setif 483,Setif,Est,AGROALIMENTAIRE,sarl,1990,38.0,36862103.0,0.6,8.3,B,No,Yes,4
+DZ-0485,SARL BTP / Construction Annaba 484,Annaba,Est,BTP / Construction ,SARL,1998,35.0,142390380.0,0.4,25.1,A,No,No,1
+DZ-0486,SNC BTP / Construction Mostaganem 485,Mostaganem,Ouest,BTP / Construction,Snc,2022,36.0,33419075.0,4.8,31.1,B,No,Yes,8
+DZ-0487,SARL BTP / CONSTRUCTION Alger 486,Alger,Centre,BTP / CONSTRUCTION,SARL,2013,23.0,15499725.0,2.9,25.9,B,No,Yes,1
+DZ-0488,SPA industrie Boumerdes 487,Boumerdes,Centre,industrie,spa,2004,20.0,30983235.0,0.5,35.2,A,Yes,No,5
+DZ-0489,EURL btp / construction Ouargla 488,Ouargla,Sud,btp / construction,eurl,2019,120.0,46750675.0,0.8,24.3,C,No,Yes,6
+DZ-0490,SARL BTP / Construction Tlemcen 489,Tlemcen,Ouest,BTP / Construction,Sarl,1987,26.0,17072655.0,4.0,11.4,B,No,Yes,2
+DZ-0491,SARL agroalimentaire Constantine 490,Constantine,Est,agroalimentaire,SARL,1979,99.0,887493823.0,1.5,10.7,B,No,Yes,7
+DZ-0492,SARL btp / construction Setif 491,Setif,Est,btp / construction,sarl,1999,8.0,4528923.0,2.8,32.7,A,No,No,7
+DZ-0493,EURL Agroalimentaire Blida 492,Blida,Centre,Agroalimentaire,EURL ,1994,47.0,36021585.0,1.0,12.0,B,No,Yes,1
+DZ-0494,SARL agroalimentaire Alger 493,Alger,Centre,agroalimentaire,sarl,1992,11.0,23100426.0,1.2,25.0,C,No,No,4
+DZ-0495,SARL services Constantine 494,Constantine,Est,services,sarl,2021,13.0,28461773.0,11.7,42.9,B,No,Yes,4
+DZ-0496,SARL INDUSTRIE Tipaza 495,Tipaza,Centre,INDUSTRIE,Sarl,1992,16.0,26294998.0,0.7,25.5,A,No,Yes,5
+DZ-0497,EURL Services Annaba 496,Annaba,Est,Services,EURL ,1976,15.0,5988498.0,1.8,22.7,B,No,Yes,1
+DZ-0498,SPA Services Alger 497,Alger,Centre,Services,spa,1984,15.0,58634960.0,4.7,39.6,A,Yes,Yes,1
+DZ-0499,SNC BTP / CONSTRUCTION Ghardaia 498,Ghardaia,Sud,BTP / CONSTRUCTION,snc,2019,94.0,130757113.0,0.7,13.0,C,No,No,7
+DZ-0500,SARL commerce Adrar 499,Adrar,Sud,commerce,SARL ,2021,26.0,136858233.0,1.3,29.8,B,No,Yes,9
+DZ-0501,SPA services Batna 500,Batna,Est,services,SPA,1986,31.0,36694341.0,2.4,23.9,A,Yes,Yes,1
+DZ-0502,EURL Services Annaba 501,Annaba,Est,Services,EURL,2021,15.0,65270170.0,150.0,38.6,A,Yes,Yes,2
+DZ-0503,EURL AGROALIMENTAIRE Boumerdes 502,Boumerdes,Centre,AGROALIMENTAIRE,eurl,1987,63.0,352302763.0,1.5,29.8,B,No,Yes,6
+DZ-0504,SNC btp / construction Oran 503,Oran,Ouest,btp / construction,snc,2021,36.0,49129249.0,1.1,27.0,B,No,No,6
+DZ-0505,SARL BTP / Construction Batna 504,Batna,Est,BTP / Construction,SARL,1985,17.0,68173978.0,2.2,32.5,A,No,Yes,2
+DZ-0506,SARL BTP / Construction Alger 505,Alger,Centre,BTP / Construction ,Sarl,1993,4.0,2739973.0,2.4,23.5,C,Yes,Yes,9
+DZ-0507,SPA SERVICES Mostaganem 506,Mostaganem,Ouest,SERVICES,Spa,2009,31.0,75900877.0,2.6,25.2,B,No,No,4
+DZ-0508,SARL services Oran 507,Oran,Ouest,services,Sarl,2013,46.0,242478490.0,0.2,21.5,B,No,No,7
+DZ-0509,SPA SERVICES Sidi Bel Abbes 508,Sidi Bel Abbes,Ouest,SERVICES,Spa,2000,8.0,24016120.0,2.5,24.3,A,No,No,6
+DZ-0510,SPA INDUSTRIE Skikda 509,Skikda,Est,INDUSTRIE,Spa,2020,18.0,244652867.0,7.7,30.6,B,No,Yes,3
+DZ-0511,SARL COMMERCE Setif 510,Setif,Est,COMMERCE,Sarl,1988,44.0,138125884.0,1.9,21.8,B,No,Yes,8
+DZ-0512,SPA industrie Tizi Ouzou 511,Tizi Ouzou,Centre,industrie,Spa,2019,4.0,5921364.0,3.1,17.4,D,No,Yes,7
+DZ-0513,SARL Pharmaceutique Sidi Bel Abbes 512,Sidi Bel Abbes,Ouest,Pharmaceutique,SARL ,2018,12.0,230927823.0,2.0,10.3,C,No,No,9
+DZ-0514,SARL Agroalimentaire Tlemcen 513,Tlemcen,Ouest,Agroalimentaire ,Sarl,1998,37.0,271067582.0,4.8,23.6,A,No,No,3
+DZ-0515,EURL Agroalimentaire Alger 514,Alger,Centre,Agroalimentaire ,EURL,2015,83.0,45650018.0,6.6,39.9,B,No,Yes,1
+DZ-0516,SPA agroalimentaire Alger 515,Alger,Centre,agroalimentaire,Spa,1975,272.0,288000042.0,0.5,23.5,B,No,Yes,2
+DZ-0517,SARL Industrie Tipaza 516,Tipaza,Centre,Industrie,Sarl,2017,212.0,183194647.0,1.4,18.9,B,No,Yes,1
+DZ-0518,SARL Commerce Oran 517,Oran,Ouest,Commerce,SARL ,1996,29.0,96379060.0,1.2,19.8,C,No,Yes,5
+DZ-0519,EURL Agroalimentaire Adrar 518,Adrar,Sud,Agroalimentaire,EURL ,1997,14.0,43836780.0,1.3,32.9,B,Yes,No,2
+DZ-0520,EURL PHARMACEUTIQUE Alger 519,Alger,Centre,PHARMACEUTIQUE,Eurl,1993,68.0,211612907.0,0.3,23.0,A,No,Yes,3
+DZ-0521,EURL AGROALIMENTAIRE Annaba 520,Annaba,Est,AGROALIMENTAIRE,EURL ,1992,13.0,6997208.0,4.2,14.7,C,No,Yes,8
+DZ-0522,SARL Pharmaceutique Tizi Ouzou 521,Tizi Ouzou,Centre,Pharmaceutique,sarl,1986,11.0,13090823.0,0.1,39.8,A,No,No,5
+DZ-0523,SARL BTP / Construction Ouargla 522,Ouargla,Sud,BTP / Construction,SARL ,2002,18.0,31672000.0,1.9,23.5,C,No,Yes,4
+DZ-0524,SARL AGROALIMENTAIRE Oran 523,Oran,Ouest,AGROALIMENTAIRE,SARL ,2002,15.0,6924066.0,2.7,18.0,C,Yes,No,5
+DZ-0525,SPA services Oran 524,Oran,Ouest,services,SPA,2007,39.0,38497329.0,0.6,32.9,B,Yes,Yes,6
+DZ-0526,SARL BTP / Construction Constantine 525,Constantine,Est,BTP / Construction ,SARL,1993,13.0,76293349.0,5.9,30.1,B,No,Yes,7
+DZ-0527,SARL BTP / Construction Tizi Ouzou 526,Tizi Ouzou,Centre,BTP / Construction ,SARL,2002,27.0,15441605.0,4.6,15.7,C,No,Yes,9
+DZ-0528,SNC BTP / Construction Blida 527,Blida,Centre,BTP / Construction,Snc,2023,142.0,901919161.0,1.6,29.9,C,Yes,No,1
+DZ-0529,SARL commerce Alger 528,Alger,Centre,commerce,Sarl,2011,28.0,132902161.0,1.3,35.8,B,No,Yes,4
+DZ-0530,SNC SERVICES Tlemcen 529,Tlemcen,Ouest,SERVICES,snc,2000,130.0,204268257.0,0.7,23.7,B,No,Yes,9
+DZ-0531,EURL BTP / Construction Oran 530,Oran,Ouest,BTP / Construction,EURL,2009,92.0,108546605.0,3.3,10.1,B,No,No,5
+DZ-0532,SPA services Biskra 531,Biskra,Sud,services,Spa,2008,47.0,181290214.0,0.4,31.7,A,No,Yes,8
+DZ-0533,SARL industrie Biskra 532,Biskra,Sud,industrie,SARL ,2009,17.0,17948574.0,2.9,36.9,A,No,Yes,1
+DZ-0534,SARL BTP / CONSTRUCTION Annaba 533,Annaba,Est,BTP / CONSTRUCTION,SARL ,2014,77.0,84596805.0,4.6,30.2,A,No,Yes,4
+DZ-0535,EURL btp / construction Oran 534,Oran,Ouest,btp / construction,EURL,1990,19.0,36959906.0,0.6,21.8,A,No,Yes,9
+DZ-0536,SPA AGROALIMENTAIRE Sidi Bel Abbes 535,Sidi Bel Abbes,Ouest,AGROALIMENTAIRE,spa,2012,24.0,8656897.0,,52.1,B,Yes,No,1
+DZ-0537,EURL Agroalimentaire Oran 536,Oran,Ouest,Agroalimentaire ,eurl,1987,35.0,21755292.0,0.1,9.2,D,No,No,1
+DZ-0538,SARL industrie Blida 537,Blida,Centre,industrie,SARL ,1997,24.0,36966580.0,6.1,21.6,C,Yes,No,4
+DZ-0539,EURL agroalimentaire Constantine 538,Constantine,Est,agroalimentaire,eurl,1996,11.0,31910705.0,,28.7,A,Yes,No,3
+DZ-0540,EURL SERVICES Alger 539,Alger,Centre,SERVICES,EURL,1990,5.0,5220892.0,2.6,31.0,B,No,Yes,7
+DZ-0541,EURL industrie Ouargla 540,Ouargla,Sud,industrie,EURL ,2002,,118498026.0,0.7,26.6,B,No,No,3
+DZ-0542,EURL Agroalimentaire Annaba 541,Annaba,Est,Agroalimentaire ,Eurl,2022,46.0,25087339.0,4.5,16.2,A,No,Yes,1
+DZ-0543,SPA services Blida 542,Blida,Centre,services,Spa,2009,4.0,16722764.0,1.8,18.0,D,No,Yes,2
+DZ-0544,EURL btp / construction Setif 543,Setif,Est,btp / construction,eurl,2019,11.0,26009207.0,0.4,37.3,B,No,Yes,4
+DZ-0545,SARL energie Setif 544,Setif,Est,energie,SARL ,2020,30.0,76136177.0,2.1,27.9,D,No,Yes,1
+DZ-0546,SARL services Tipaza 545,Tipaza,Centre,services,SARL ,1982,40.0,117210257.0,1.3,10.2,B,No,No,1
+DZ-0547,SARL commerce Alger 546,Alger,Centre,commerce,Sarl,2018,5.0,10553202.0,2.7,40.6,B,No,Yes,8
+DZ-0548,SARL SERVICES Setif 547,Setif,Est,SERVICES,SARL ,1996,22.0,29621892.0,5.3,45.7,A,Yes,Yes,7
+DZ-0549,SARL agroalimentaire Constantine 548,Constantine,Est,agroalimentaire,SARL ,1995,44.0,215379743.0,1.3,23.2,B,No,Yes,8
+DZ-0550,SARL INDUSTRIE Oran 549,Oran,Ouest,INDUSTRIE,SARL ,2000,17.0,38214220.0,0.9,35.4,A,No,Yes,4
+DZ-0551,SARL PHARMACEUTIQUE Constantine 550,Constantine,Est,PHARMACEUTIQUE,sarl,2014,33.0,57306924.0,0.0,40.3,C,No,Yes,6
+DZ-0552,SARL Services Oran 551,Oran,Ouest,Services,SARL ,1995,14.0,27567100.0,2.1,12.1,C,No,No,3
+DZ-0553,SPA Commerce Annaba 552,Annaba,Est,Commerce,SPA,1999,,129698173.0,1.3,28.1,C,No,Yes,8
+DZ-0554,SPA commerce Annaba 553,Annaba,Est,commerce,spa,2015,10.0,17226727.0,,38.3,C,No,No,4
+DZ-0555,SARL Agroalimentaire Tlemcen 554,Tlemcen,Ouest,Agroalimentaire ,SARL ,1975,7.0,19831760.0,0.5,24.3,C,No,Yes,3
+DZ-0556,SNC AGROALIMENTAIRE Tizi Ouzou 555,Tizi Ouzou,Centre,AGROALIMENTAIRE,SNC,1980,25.0,23445465.0,1.4,19.9,A,No,Yes,4
+DZ-0557,SARL Services Alger 556,Alger,Centre,Services,sarl,1997,5.0,4971365.0,10.4,43.7,B,Yes,Yes,6
+DZ-0558,SARL BTP / Construction Alger 557,Alger,Centre,BTP / Construction ,Sarl,1997,2.0,6203090.0,0.9,30.3,C,No,No,7
+DZ-0559,SARL commerce Skikda 558,Skikda,Est,commerce,Sarl,2017,81.0,142986057.0,,21.9,B,No,Yes,7
+DZ-0560,SARL Pharmaceutique Setif 559,Setif,Est,Pharmaceutique,sarl,2017,8.0,34502972.0,3.7,25.5,C,No,No,4
+DZ-0561,EURL BTP / Construction Batna 560,Batna,Est,BTP / Construction ,EURL ,1997,6.0,16499864.0,3.5,25.6,A,No,No,8
+DZ-0562,EURL Agroalimentaire Blida 561,Blida,Centre,Agroalimentaire ,EURL ,2006,10.0,12742874.0,1.0,20.8,A,No,No,7
+DZ-0563,SARL Commerce Alger 562,Alger,Centre,Commerce,Sarl,2004,10.0,31410795.0,2.4,26.7,D,Yes,No,2
+DZ-0564,SARL btp / construction Alger 563,Alger,Centre,btp / construction,Sarl,1987,21.0,108501570.0,5.1,24.6,B,No,No,8
+DZ-0565,SARL COMMERCE Tipaza 564,Tipaza,Centre,COMMERCE,Sarl,2017,7.0,19845618.0,0.0,34.9,A,No,Yes,9
+DZ-0566,SARL BTP / Construction Annaba 565,Annaba,Est,BTP / Construction,SARL,1992,42.0,141829696.0,,28.4,C,No,No,5
+DZ-0567,SARL Industrie Tizi Ouzou 566,Tizi Ouzou,Centre,Industrie,Sarl,1997,50.0,86409340.0,0.6,9.8,D,No,Yes,4
+DZ-0568,SARL AGROALIMENTAIRE Constantine 567,Constantine,Est,AGROALIMENTAIRE,SARL,1989,6.0,26329259.0,1.2,24.1,A,No,No,4
+DZ-0569,SPA services Mostaganem 568,Mostaganem,Ouest,services,spa,2007,12.0,14951980.0,1.3,24.4,C,No,Yes,4
+DZ-0570,SPA SERVICES Tipaza 569,Tipaza,Centre,SERVICES,Spa,1995,14.0,36393173.0,3.4,24.7,D,No,Yes,6
+DZ-0571,SARL Services Constantine 570,Constantine,Est,Services,SARL ,2013,20.0,309768932.0,0.2,21.8,D,No,Yes,4
+DZ-0572,SPA agroalimentaire Oran 571,Oran,Ouest,agroalimentaire,Spa,1997,81.0,247161864.0,1.8,13.6,D,No,Yes,7
+DZ-0573,SARL Industrie Tizi Ouzou 572,Tizi Ouzou,Centre,Industrie,Sarl,2001,86.0,121786286.0,2.1,39.1,B,No,Yes,7
+DZ-0574,SARL commerce Setif 573,Setif,Est,commerce,sarl,2019,383.0,541255065.0,1.7,44.7,B,No,Yes,5
+DZ-0575,SARL Agroalimentaire Tlemcen 574,Tlemcen,Ouest,Agroalimentaire ,SARL,2018,2.0,3745531.0,3.3,34.8,A,No,No,5
+DZ-0576,EURL Agroalimentaire Sidi Bel Abbes 575,Sidi Bel Abbes,Ouest,Agroalimentaire ,EURL,1992,9.0,35258641.0,1.2,32.3,A,No,Yes,8
+DZ-0577,SNC Agroalimentaire Alger 576,Alger,Centre,Agroalimentaire,Snc,1998,180.0,401042858.0,7.2,34.1,B,No,Yes,7
+DZ-0578,EURL industrie Mostaganem 577,Mostaganem,Ouest,industrie,eurl,2021,3.0,3540541.0,1.6,34.1,B,No,No,7
+DZ-0579,SARL services Constantine 578,Constantine,Est,services,sarl,2014,176.0,207417951.0,2.1,12.3,A,No,Yes,6
+DZ-0580,EURL Services Blida 579,Blida,Centre,Services,eurl,2016,29.0,64937465.0,4.4,32.4,B,No,Yes,7
+DZ-0581,SARL agroalimentaire Constantine 580,Constantine,Est,agroalimentaire,sarl,1981,30.0,61534797.0,0.8,17.3,A,No,No,7
+DZ-0582,SPA BTP / Construction Adrar 581,Adrar,Sud,BTP / Construction ,spa,2022,6.0,17119700.0,0.2,23.5,C,No,No,2
+DZ-0583,SARL SERVICES Constantine 582,Constantine,Est,SERVICES,SARL,1994,15.0,61962636.0,3.1,36.3,B,No,Yes,2
+DZ-0584,SARL Services Boumerdes 583,Boumerdes,Centre,Services,SARL,2001,168.0,2952304065.0,,27.0,B,No,Yes,7
+DZ-0585,EURL ENERGIE Setif 584,Setif,Est,ENERGIE,EURL,1980,23.0,14159090.0,5.7,25.7,B,No,Yes,7
+DZ-0586,EURL Agroalimentaire Blida 585,Blida,Centre,Agroalimentaire,Eurl,2001,15.0,51523053.0,10.1,28.3,A,No,Yes,7
+DZ-0587,SARL industrie Alger 586,Alger,Centre,industrie,SARL ,1983,38.0,81509679.0,1.3,17.9,D,No,Yes,5
+DZ-0588,EURL BTP / CONSTRUCTION Alger 587,Alger,Centre,BTP / CONSTRUCTION,eurl,2019,20.0,9066268.0,1.3,31.0,B,No,No,1
+DZ-0589,SARL BTP / CONSTRUCTION Alger 588,Alger,Centre,BTP / CONSTRUCTION,Sarl,2005,36.0,193956316.0,1.3,16.8,B,No,No,2
+DZ-0590,EURL Industrie Alger 589,Alger,Centre,Industrie,eurl,1995,10.0,27771578.0,1.0,8.2,A,No,No,9
+DZ-0591,SPA INDUSTRIE Alger 590,Alger,Centre,INDUSTRIE,SPA,2000,23.0,86472694.0,3.8,47.5,B,No,Yes,8
+DZ-0592,SPA ENERGIE Setif 591,Setif,Est,ENERGIE,Spa,2014,12.0,6109598.0,3.6,32.9,A,No,No,8
+DZ-0593,EURL Agroalimentaire Alger 592,Alger,Centre,Agroalimentaire,EURL,2022,3.0,4986669.0,1.6,28.2,B,No,Yes,1
+DZ-0594,SARL Agroalimentaire Tipaza 593,Tipaza,Centre,Agroalimentaire,sarl,2019,42.0,35121079.0,0.1,38.8,B,No,Yes,6
+DZ-0595,SARL INDUSTRIE Tlemcen 594,Tlemcen,Ouest,INDUSTRIE,sarl,1987,6.0,67136621.0,,22.5,C,No,Yes,9
+DZ-0596,EURL SERVICES Constantine 595,Constantine,Est,SERVICES,EURL ,2023,20.0,99073499.0,0.9,37.4,C,No,Yes,8
+DZ-0597,SARL btp / construction Setif 596,Setif,Est,btp / construction,sarl,1997,68.0,78196346.0,4.2,38.3,A,No,No,3
+DZ-0598,SARL Agroalimentaire Alger 597,Alger,Centre,Agroalimentaire ,SARL,1994,5.0,2899726.0,0.2,16.4,A,No,Yes,4
+DZ-0599,SARL AGROALIMENTAIRE Alger 598,Alger,Centre,AGROALIMENTAIRE,sarl,2011,48.0,111155987.0,4.1,35.0,B,No,Yes,3
+DZ-0600,SARL Commerce Alger 599,Alger,Centre,Commerce,SARL ,2002,18.0,85524151.0,2.8,49.7,A,Yes,Yes,6
+DZ-0601,EURL Agroalimentaire Alger 600,Alger,Centre,Agroalimentaire,EURL ,1991,8.0,3958591.0,3.3,23.4,A,Yes,No,9
+DZ-0602,SARL BTP / CONSTRUCTION Blida 601,Blida,Centre,BTP / CONSTRUCTION,SARL,2002,227.0,213581763.0,1.4,16.3,C,No,Yes,8
+DZ-0603,EURL AGROALIMENTAIRE Alger 602,Alger,Centre,AGROALIMENTAIRE,Eurl,2015,25.0,20468712.0,2.8,26.3,A,No,Yes,4
+DZ-0604,SARL BTP / Construction Alger 603,Alger,Centre,BTP / Construction ,sarl,1976,13.0,51572869.0,2.3,33.5,C,Yes,Yes,2
+DZ-0605,SARL Agroalimentaire Alger 604,Alger,Centre,Agroalimentaire ,SARL ,1999,10.0,14749531.0,3.7,33.8,A,No,Yes,8
+DZ-0606,SARL services Constantine 605,Constantine,Est,services,sarl,2015,65.0,99139455.0,1.5,8.3,D,No,Yes,8
+DZ-0607,SARL Agroalimentaire Blida 606,Blida,Centre,Agroalimentaire,sarl,1980,13.0,29641119.0,1.6,26.4,B,No,Yes,6
+DZ-0608,SARL Commerce Tipaza 607,Tipaza,Centre,Commerce,Sarl,1985,56.0,54993582.0,2.6,21.1,C,No,Yes,8
+DZ-0609,EURL agroalimentaire Constantine 608,Constantine,Est,agroalimentaire,EURL ,2012,24.0,14993157.0,0.3,28.5,A,No,Yes,9
+DZ-0610,SARL SERVICES Batna 609,Batna,Est,SERVICES,sarl,1980,84.0,498226290.0,1.4,10.7,C,No,No,1
+DZ-0611,SPA COMMERCE Alger 610,Alger,Centre,COMMERCE,SPA,2019,8.0,51106902.0,8.9,40.1,C,Yes,No,9
+DZ-0612,SARL INDUSTRIE Oran 611,Oran,Ouest,INDUSTRIE,SARL,1985,9.0,20601832.0,0.1,28.5,C,No,Yes,2
+DZ-0613,SARL SERVICES Setif 612,Setif,Est,SERVICES,sarl,1988,18.0,43666692.0,0.9,18.9,B,No,Yes,1
+DZ-0614,EURL BTP / Construction Alger 613,Alger,Centre,BTP / Construction ,EURL ,1976,20.0,108747958.0,0.9,6.3,C,No,Yes,8
+DZ-0615,SARL BTP / CONSTRUCTION Tlemcen 614,Tlemcen,Ouest,BTP / CONSTRUCTION,sarl,2014,17.0,38207263.0,2.5,29.9,A,No,Yes,8
+DZ-0616,SARL industrie Mostaganem 615,Mostaganem,Ouest,industrie,SARL ,1977,443.0,628161241.0,0.3,24.2,B,No,No,4
+DZ-0617,SARL Energie Alger 616,Alger,Centre,Energie,SARL ,2009,237.0,484937921.0,2.5,19.7,C,No,No,8
+DZ-0618,SARL INDUSTRIE Blida 617,Blida,Centre,INDUSTRIE,Sarl,2007,34.0,205487433.0,0.2,14.1,B,No,Yes,7
+DZ-0619,SPA SERVICES Oran 618,Oran,Ouest,SERVICES,Spa,1998,39.0,80697567.0,0.2,33.3,A,No,Yes,2
+DZ-0620,SARL INDUSTRIE Skikda 619,Skikda,Est,INDUSTRIE,Sarl,1993,19.0,22052421.0,3.3,39.0,B,No,Yes,5
+DZ-0621,EURL services Alger 620,Alger,Centre,services,eurl,1992,8.0,17841597.0,1.0,22.4,C,No,Yes,4
+DZ-0622,SPA AGROALIMENTAIRE Blida 621,Blida,Centre,AGROALIMENTAIRE,Spa,2023,20.0,67034018.0,9.5,29.3,A,No,Yes,3
+DZ-0623,SARL services Tipaza 622,Tipaza,Centre,services,Sarl,1998,57.0,173563496.0,0.1,24.5,A,No,Yes,1
+DZ-0624,SPA PHARMACEUTIQUE Constantine 623,Constantine,Est,PHARMACEUTIQUE,SPA,2019,103.0,317817586.0,1.5,29.6,A,No,No,5
+DZ-0625,SARL AGROALIMENTAIRE Setif 624,Setif,Est,AGROALIMENTAIRE,SARL ,2009,73.0,74709461.0,0.3,17.5,C,No,Yes,8
+DZ-0626,SNC Industrie Tipaza 625,Tipaza,Centre,Industrie,Snc,1975,5.0,18356986.0,1.1,29.5,A,No,Yes,9
+DZ-0627,SARL Agroalimentaire Constantine 626,Constantine,Est,Agroalimentaire ,SARL ,2010,18.0,36511744.0,15.8,37.0,C,Yes,No,7
+DZ-0628,EURL SERVICES Skikda 627,Skikda,Est,SERVICES,EURL,1999,5.0,5609684.0,5.5,31.4,B,No,Yes,1
+DZ-0629,SARL AGROALIMENTAIRE Alger 628,Alger,Centre,AGROALIMENTAIRE,SARL,2019,89.0,324682305.0,0.1,23.4,C,No,Yes,1
+DZ-0630,SARL Services Blida 629,Blida,Centre,Services,Sarl,2023,16.0,22068849.0,2.1,30.6,D,No,Yes,1
+DZ-0631,EURL industrie Batna 630,Batna,Est,industrie,EURL,2017,23.0,12942879.0,2.6,37.8,A,Yes,Yes,2
+DZ-0632,EURL BTP / CONSTRUCTION Tlemcen 631,Tlemcen,Ouest,BTP / CONSTRUCTION,EURL ,2008,42.0,37400241.0,0.6,21.6,B,No,No,1
+DZ-0633,SARL INDUSTRIE Constantine 632,Constantine,Est,INDUSTRIE,sarl,1999,514.0,881304469.0,0.4,17.7,C,Yes,No,4
+DZ-0634,SARL commerce Annaba 633,Annaba,Est,commerce,SARL ,1990,33.0,103921814.0,5.9,32.1,B,Yes,No,9
+DZ-0635,EURL PHARMACEUTIQUE Alger 634,Alger,Centre,PHARMACEUTIQUE,eurl,2008,19.0,18871870.0,8.7,33.3,A,No,No,4
+DZ-0636,EURL Agroalimentaire Constantine 635,Constantine,Est,Agroalimentaire,Eurl,2003,6.0,9813107.0,12.0,35.1,C,Yes,Yes,4
+DZ-0637,SNC BTP / Construction Annaba 636,Annaba,Est,BTP / Construction,snc,1993,122.0,91398101.0,3.9,21.2,D,No,No,7
+DZ-0638,EURL AGROALIMENTAIRE Blida 637,Blida,Centre,AGROALIMENTAIRE,EURL,1997,20.0,86994774.0,2.7,27.0,B,No,No,9
+DZ-0639,SNC Energie Blida 638,Blida,Centre,Energie,snc,1993,152.0,1190626424.0,1.1,22.3,B,No,Yes,7
+DZ-0640,EURL Pharmaceutique Tipaza 639,Tipaza,Centre,Pharmaceutique,EURL ,1999,83.0,596307259.0,0.5,32.7,B,No,Yes,1
+DZ-0641,SARL SERVICES Alger 640,Alger,Centre,SERVICES,Sarl,1990,15.0,64361993.0,0.2,28.1,A,No,Yes,1
+DZ-0642,SARL COMMERCE Boumerdes 641,Boumerdes,Centre,COMMERCE,Sarl,1983,5.0,19765447.0,3.0,13.0,C,No,Yes,4
+DZ-0643,EURL Services Blida 642,Blida,Centre,Services,EURL,1975,33.0,12472090.0,3.8,33.8,C,No,Yes,4
+DZ-0644,EURL services Boumerdes 643,Boumerdes,Centre,services,Eurl,2016,12.0,27416216.0,4.4,32.6,C,No,No,1
+DZ-0645,SARL Agroalimentaire Alger 644,Alger,Centre,Agroalimentaire ,sarl,1993,26.0,34664353.0,6.1,38.0,A,No,No,6
+DZ-0646,SARL industrie Tlemcen 645,Tlemcen,Ouest,industrie,Sarl,2007,78.0,312802299.0,5.3,35.4,B,No,Yes,2
+DZ-0647,SNC AGROALIMENTAIRE Annaba 646,Annaba,Est,AGROALIMENTAIRE,SNC,2008,4.0,1041545.0,20.6,34.5,A,No,Yes,5
+DZ-0648,SARL COMMERCE Setif 647,Setif,Est,COMMERCE,SARL ,1990,33.0,76353293.0,0.7,29.3,B,No,No,8
+DZ-0649,SARL commerce Oran 648,Oran,Ouest,commerce,SARL ,2018,57.0,95200547.0,3.6,26.3,C,No,No,3
+DZ-0650,SARL Industrie Constantine 649,Constantine,Est,Industrie,Sarl,2014,60.0,291074122.0,2.2,34.8,A,No,Yes,9
+DZ-0651,SARL agroalimentaire Alger 650,Alger,Centre,agroalimentaire,sarl,1992,5.0,34203124.0,0.8,25.3,B,No,No,7
+DZ-0652,SARL BTP / CONSTRUCTION Annaba 651,Annaba,Est,BTP / CONSTRUCTION,SARL,2008,39.0,36780738.0,10.0,47.4,C,No,No,9
+DZ-0653,SARL BTP / Construction Annaba 652,Annaba,Est,BTP / Construction ,sarl,1999,92.0,89955011.0,5.7,23.6,D,Yes,No,1
+DZ-0654,SARL BTP / Construction Skikda 653,Skikda,Est,BTP / Construction ,SARL,2019,36.0,85833183.0,0.3,21.3,C,No,Yes,5
+DZ-0655,EURL agroalimentaire Constantine 654,Constantine,Est,agroalimentaire,Eurl,1980,22.0,174607753.0,0.1,12.6,C,No,Yes,3
+DZ-0656,SARL pharmaceutique Alger 655,Alger,Centre,pharmaceutique,SARL,1995,86.0,178922451.0,2.9,15.4,B,No,No,4
+DZ-0657,SPA SERVICES Boumerdes 656,Boumerdes,Centre,SERVICES,SPA,1980,11.0,7838563.0,2.3,23.6,A,Yes,Yes,4
+DZ-0658,SPA BTP / Construction Tipaza 657,Tipaza,Centre,BTP / Construction ,Spa,2006,5.0,6105760.0,6.9,15.6,B,No,No,7
+DZ-0659,SARL BTP / Construction Setif 658,Setif,Est,BTP / Construction ,sarl,2015,20.0,46635080.0,0.7,31.3,B,No,Yes,8
+DZ-0660,EURL btp / construction Annaba 659,Annaba,Est,btp / construction,Eurl,2022,44.0,105724961.0,0.2,41.7,C,No,Yes,5
+DZ-0661,SARL Services Tipaza 660,Tipaza,Centre,Services,SARL,2017,77.0,86923181.0,0.8,44.7,B,No,Yes,7
+DZ-0662,SPA Services Adrar 661,Adrar,Sud,Services,Spa,2013,44.0,52881128.0,0.0,19.9,B,No,Yes,3
+DZ-0663,SARL Pharmaceutique Annaba 662,Annaba,Est,Pharmaceutique,SARL,2005,62.0,56057022.0,0.1,19.9,B,No,No,3
+DZ-0664,EURL Services Blida 663,Blida,Centre,Services,Eurl,2016,77.0,380403226.0,6.2,47.0,A,No,Yes,3
+DZ-0665,EURL energie Alger 664,Alger,Centre,energie,EURL ,1984,,17285753.0,1.1,21.1,C,No,No,4
+DZ-0666,SARL COMMERCE Alger 665,Alger,Centre,COMMERCE,SARL ,2004,21.0,28708020.0,1.3,24.5,B,No,No,6
+DZ-0667,SARL AGROALIMENTAIRE Blida 666,Blida,Centre,AGROALIMENTAIRE,Sarl,1992,101.0,134963939.0,0.0,19.0,C,No,Yes,5
+DZ-0668,EURL Pharmaceutique Alger 667,Alger,Centre,Pharmaceutique,eurl,1998,6.0,3291960.0,0.8,31.3,B,No,No,8
+DZ-0669,EURL Agroalimentaire Alger 668,Alger,Centre,Agroalimentaire,EURL,1983,39.0,38757289.0,4.1,23.5,B,Yes,Yes,5
+DZ-0670,SARL commerce Boumerdes 669,Boumerdes,Centre,commerce,SARL ,2005,11.0,58258779.0,2.4,26.2,C,No,No,5
+DZ-0671,EURL BTP / CONSTRUCTION Alger 670,Alger,Centre,BTP / CONSTRUCTION,eurl,1989,82.0,61792279.0,3.5,27.6,C,No,Yes,2
+DZ-0672,SARL Commerce Tlemcen 671,Tlemcen,Ouest,Commerce,SARL,1978,24.0,22012917.0,1.5,23.6,B,No,Yes,5
+DZ-0673,EURL COMMERCE Alger 672,Alger,Centre,COMMERCE,EURL ,2014,,17070104.0,0.9,34.2,B,No,Yes,7
+DZ-0674,SARL COMMERCE Constantine 673,Constantine,Est,COMMERCE,SARL ,1983,164.0,302435074.0,1.6,20.9,B,No,No,2
+DZ-0675,SPA COMMERCE Tizi Ouzou 674,Tizi Ouzou,Centre,COMMERCE,Spa,2019,8.0,71687211.0,1.0,18.5,C,No,No,6
+DZ-0676,SARL BTP / Construction Adrar 675,Adrar,Sud,BTP / Construction,SARL,1983,31.0,55275030.0,4.6,26.0,C,No,Yes,7
+DZ-0677,SARL Agroalimentaire Alger 676,Alger,Centre,Agroalimentaire ,sarl,2000,20.0,41830737.0,0.9,10.6,C,No,Yes,5
+DZ-0678,SARL btp / construction Tizi Ouzou 677,Tizi Ouzou,Centre,btp / construction,sarl,1978,44.0,46169587.0,2.7,29.6,B,No,Yes,9
+DZ-0679,SARL agroalimentaire Ouargla 678,Ouargla,Sud,agroalimentaire,sarl,1991,205.0,386914982.0,0.4,32.3,B,Yes,No,4
+DZ-0680,SARL industrie Tlemcen 679,Tlemcen,Ouest,industrie,SARL,1990,13.0,68901576.0,2.9,21.5,B,No,Yes,1
+DZ-0681,SARL BTP / Construction Oran 680,Oran,Ouest,BTP / Construction,sarl,1989,7.0,15560367.0,6.1,17.3,C,No,No,8
+DZ-0682,SPA energie Blida 681,Blida,Centre,energie,spa,2009,10.0,109124628.0,2.3,23.9,B,No,Yes,8
+DZ-0683,SARL Industrie Alger 682,Alger,Centre,Industrie,sarl,1979,19.0,103183834.0,2.1,23.6,B,No,Yes,7
+DZ-0684,SARL COMMERCE Setif 683,Setif,Est,COMMERCE,Sarl,1979,26.0,48112061.0,8.1,32.0,A,No,No,8
+DZ-0685,SARL AGROALIMENTAIRE Mostaganem 684,Mostaganem,Ouest,AGROALIMENTAIRE,Sarl,1994,28.0,51012140.0,2.5,36.3,D,Yes,No,2
+DZ-0686,SARL COMMERCE Annaba 685,Annaba,Est,COMMERCE,SARL,1989,178.0,1301160064.0,0.8,30.0,C,No,No,3
+DZ-0687,SARL pharmaceutique Annaba 686,Annaba,Est,pharmaceutique,SARL,1992,147.0,325311274.0,0.9,31.3,B,No,Yes,9
+DZ-0688,SARL Services Blida 687,Blida,Centre,Services,sarl,2021,103.0,630400719.0,3.1,29.1,B,No,No,1
+DZ-0689,SARL SERVICES Oran 688,Oran,Ouest,SERVICES,Sarl,1976,390.0,3838980261.0,3.3,20.2,A,No,Yes,8
+DZ-0690,SARL Industrie Alger 689,Alger,Centre,Industrie,SARL ,2003,61.0,102718045.0,0.9,38.7,A,No,No,8
+DZ-0691,SARL Agroalimentaire Boumerdes 690,Boumerdes,Centre,Agroalimentaire ,SARL ,1987,83.0,218087060.0,1.1,27.1,B,Yes,Yes,7
+DZ-0692,EURL SERVICES Tizi Ouzou 691,Tizi Ouzou,Centre,SERVICES,eurl,1978,59.0,256218407.0,11.8,35.4,C,No,Yes,5
+DZ-0693,SARL BTP / Construction Constantine 692,Constantine,Est,BTP / Construction ,sarl,2016,50.0,183187914.0,0.3,30.0,C,No,Yes,4
+DZ-0694,SARL agroalimentaire Blida 693,Blida,Centre,agroalimentaire,Sarl,2019,38.0,138444315.0,1.3,29.7,B,No,Yes,6
+DZ-0695,SNC BTP / Construction Alger 694,Alger,Centre,BTP / Construction ,Snc,1984,,10916759.0,0.2,31.8,B,No,Yes,1
+DZ-0696,SARL Agroalimentaire Setif 695,Setif,Est,Agroalimentaire ,Sarl,2005,,6034636.0,4.3,30.8,B,No,No,5
+DZ-0697,EURL agroalimentaire Boumerdes 696,Boumerdes,Centre,agroalimentaire,EURL,2015,21.0,28016630.0,0.2,34.1,A,No,No,4
+DZ-0698,SARL Agroalimentaire Annaba 697,Annaba,Est,Agroalimentaire,SARL,1982,46.0,240968804.0,2.8,33.0,A,Yes,No,4
+DZ-0699,EURL energie Alger 698,Alger,Centre,energie,eurl,1977,27.0,19926019.0,0.1,18.6,C,No,Yes,7
+DZ-0700,EURL services Constantine 699,Constantine,Est,services,EURL,2022,8.0,53651657.0,2.8,27.0,D,No,Yes,9
+DZ-0701,SARL Energie Annaba 700,Annaba,Est,Energie,Sarl,2020,20.0,74001770.0,4.6,29.3,B,No,No,8
+DZ-0702,SNC btp / construction Alger 701,Alger,Centre,btp / construction,Snc,1983,19.0,94851509.0,1.3,11.0,C,No,Yes,8
+DZ-0703,SARL BTP / CONSTRUCTION Boumerdes 702,Boumerdes,Centre,BTP / CONSTRUCTION,SARL,2004,23.0,21679285.0,1.8,19.5,D,Yes,Yes,5
+DZ-0704,SARL Services Alger 703,Alger,Centre,Services,SARL ,1985,42.0,88234757.0,1.3,29.0,A,No,No,6
+DZ-0705,EURL BTP / CONSTRUCTION Alger 704,Alger,Centre,BTP / CONSTRUCTION,eurl,2009,53.0,133477855.0,0.9,14.6,C,No,Yes,2
+DZ-0706,SPA agroalimentaire Adrar 705,Adrar,Sud,agroalimentaire,spa,2011,14.0,34039458.0,4.1,28.1,B,No,Yes,3
+DZ-0707,SARL industrie Boumerdes 706,Boumerdes,Centre,industrie,SARL ,2016,72.0,180852446.0,0.8,16.2,B,No,No,5
+DZ-0708,SARL agroalimentaire Oran 707,Oran,Ouest,agroalimentaire,SARL,1987,85.0,135087067.0,3.2,23.0,B,No,Yes,2
+DZ-0709,SARL Services Blida 708,Blida,Centre,Services,sarl,2010,35.0,77323906.0,0.6,19.7,C,No,No,3
+DZ-0710,SARL Industrie Batna 709,Batna,Est,Industrie,sarl,1987,51.0,231172975.0,0.7,17.9,C,No,Yes,4
+DZ-0711,EURL Agroalimentaire Oran 710,Oran,Ouest,Agroalimentaire,eurl,1986,72.0,56145454.0,1.0,11.4,A,No,No,6
+DZ-0712,SARL agroalimentaire Annaba 711,Annaba,Est,agroalimentaire,Sarl,2011,7.0,47848496.0,,27.6,B,No,Yes,5
+DZ-0713,SARL commerce Constantine 712,Constantine,Est,commerce,Sarl,1984,78.0,339243261.0,1.5,20.5,A,Yes,No,4
+DZ-0714,SARL services Tizi Ouzou 713,Tizi Ouzou,Centre,services,SARL ,1983,10.0,9160612.0,3.4,23.7,C,Yes,Yes,2
+DZ-0715,SARL Agroalimentaire Tipaza 714,Tipaza,Centre,Agroalimentaire,SARL,1981,11.0,29649746.0,0.6,25.0,B,No,No,5
+DZ-0716,SARL energie Mostaganem 715,Mostaganem,Ouest,energie,Sarl,1976,30.0,122350007.0,0.0,26.3,C,No,Yes,5
+DZ-0717,EURL AGROALIMENTAIRE Oran 716,Oran,Ouest,AGROALIMENTAIRE,eurl,1997,2.0,1476098.0,3.7,18.3,B,No,Yes,7
+DZ-0718,SNC industrie Ouargla 717,Ouargla,Sud,industrie,Snc,2013,30.0,61514294.0,4.3,43.4,A,No,No,1
+DZ-0719,SPA ENERGIE Alger 718,Alger,Centre,ENERGIE,SPA,2014,72.0,134067489.0,0.2,25.5,A,No,Yes,4
+DZ-0720,SARL agroalimentaire Skikda 719,Skikda,Est,agroalimentaire,Sarl,2013,4.0,4731865.0,2.4,24.8,B,No,Yes,5
+DZ-0721,SPA Agroalimentaire Sidi Bel Abbes 720,Sidi Bel Abbes,Ouest,Agroalimentaire ,spa,1995,81.0,172919136.0,1.2,20.8,A,No,Yes,8
+DZ-0722,EURL Agroalimentaire Alger 721,Alger,Centre,Agroalimentaire ,EURL ,1997,11.0,13492790.0,3.9,29.4,B,No,Yes,8
+DZ-0723,EURL BTP / Construction Alger 722,Alger,Centre,BTP / Construction,eurl,2003,31.0,184550346.0,5.2,49.8,A,No,Yes,1
+DZ-0724,SARL agroalimentaire Skikda 723,Skikda,Est,agroalimentaire,SARL,1988,13.0,15613304.0,4.8,16.4,B,No,Yes,5
+DZ-0725,SARL INDUSTRIE Annaba 724,Annaba,Est,INDUSTRIE,SARL ,2000,46.0,171865809.0,3.8,12.9,B,No,Yes,1
+DZ-0726,SARL AGROALIMENTAIRE Oran 725,Oran,Ouest,AGROALIMENTAIRE,Sarl,1979,76.0,40081452.0,0.8,24.7,B,No,Yes,1
+DZ-0727,SARL services Alger 726,Alger,Centre,services,Sarl,2005,50.0,87100672.0,4.2,32.6,C,No,Yes,2
+DZ-0728,SARL ENERGIE Oran 727,Oran,Ouest,ENERGIE,Sarl,1999,24.0,48057211.0,1.9,27.3,B,No,Yes,2
+DZ-0729,SARL COMMERCE Blida 728,Blida,Centre,COMMERCE,SARL ,2005,15.0,25459954.0,0.1,21.9,D,No,No,9
+DZ-0730,SARL Services Alger 729,Alger,Centre,Services,sarl,1994,23.0,33212590.0,1.5,15.6,A,No,No,4
+DZ-0731,EURL BTP / Construction Alger 730,Alger,Centre,BTP / Construction ,EURL ,2018,50.0,58119453.0,7.1,33.4,B,Yes,Yes,3
+DZ-0732,SARL services Oran 731,Oran,Ouest,services,SARL ,1991,52.0,188550483.0,5.5,31.0,B,No,Yes,1
+DZ-0733,SARL services Setif 732,Setif,Est,services,SARL,2019,45.0,198485930.0,0.3,38.5,B,No,No,2
+DZ-0734,SNC BTP / Construction Constantine 733,Constantine,Est,BTP / Construction ,Snc,1976,6.0,11139755.0,3.4,27.2,C,No,Yes,6
+DZ-0735,SPA agroalimentaire Tipaza 734,Tipaza,Centre,agroalimentaire,spa,1999,24.0,19791118.0,4.1,39.4,B,Yes,Yes,9
+DZ-0736,EURL COMMERCE Tlemcen 735,Tlemcen,Ouest,COMMERCE,eurl,1987,12.0,99938556.0,0.8,15.2,B,No,Yes,5
+DZ-0737,SNC BTP / CONSTRUCTION Tizi Ouzou 736,Tizi Ouzou,Centre,BTP / CONSTRUCTION,snc,2013,51.0,50022711.0,1.6,33.5,B,Yes,No,4
+DZ-0738,SARL agroalimentaire Oran 737,Oran,Ouest,agroalimentaire,Sarl,2002,11.0,6785900.0,3.1,14.3,D,No,Yes,5
+DZ-0739,SNC BTP / Construction Constantine 738,Constantine,Est,BTP / Construction ,Snc,2016,40.0,15851615.0,1.4,34.5,D,No,No,9
+DZ-0740,SARL BTP / Construction Tipaza 739,Tipaza,Centre,BTP / Construction,Sarl,1980,18.0,38645205.0,0.3,10.5,B,No,No,7
+DZ-0741,SARL Commerce Constantine 740,Constantine,Est,Commerce,Sarl,1977,3.0,4998654.0,3.1,21.1,A,No,Yes,8
+DZ-0742,SARL Industrie Boumerdes 741,Boumerdes,Centre,Industrie,Sarl,2009,68.0,307588382.0,6.1,15.6,C,No,No,4
+DZ-0743,SARL INDUSTRIE Skikda 742,Skikda,Est,INDUSTRIE,SARL ,1992,24.0,77587856.0,2.6,22.4,D,No,Yes,8
+DZ-0744,SARL agroalimentaire Constantine 743,Constantine,Est,agroalimentaire,Sarl,1985,100.0,250089939.0,3.7,32.3,B,Yes,Yes,6
+DZ-0745,EURL BTP / Construction Blida 744,Blida,Centre,BTP / Construction,Eurl,1994,4.0,6383331.0,1.1,37.3,B,No,Yes,5
+DZ-0746,EURL Services Tlemcen 745,Tlemcen,Ouest,Services,Eurl,1979,18.0,86733744.0,,23.4,D,No,Yes,7
+DZ-0747,EURL Agroalimentaire Tizi Ouzou 746,Tizi Ouzou,Centre,Agroalimentaire,Eurl,1993,19.0,167811335.0,2.6,18.0,C,No,Yes,6
+DZ-0748,SARL BTP / CONSTRUCTION Annaba 747,Annaba,Est,BTP / CONSTRUCTION,sarl,1996,33.0,146669296.0,1.0,32.3,B,No,Yes,3
+DZ-0749,SPA industrie Mostaganem 748,Mostaganem,Ouest,industrie,Spa,1993,6.0,8210580.0,4.9,19.6,B,No,Yes,5
+DZ-0750,EURL agroalimentaire Setif 749,Setif,Est,agroalimentaire,EURL ,2021,45.0,166734775.0,0.3,17.5,D,No,Yes,9
+DZ-0751,SARL SERVICES Alger 750,Alger,Centre,SERVICES,SARL ,1990,201.0,288912123.0,1.4,28.4,C,Yes,Yes,7
+DZ-0752,EURL AGROALIMENTAIRE Sidi Bel Abbes 751,Sidi Bel Abbes,Ouest,AGROALIMENTAIRE,EURL ,1998,41.0,33582586.0,1.3,11.0,C,No,No,4
+DZ-0753,SARL Agroalimentaire Setif 752,Setif,Est,Agroalimentaire,SARL,2015,27.0,26078079.0,,41.4,C,No,Yes,7
+DZ-0754,SARL agroalimentaire Boumerdes 753,Boumerdes,Centre,agroalimentaire,sarl,1978,5.0,7443824.0,0.4,39.2,A,No,No,5
+DZ-0755,SPA Energie Alger 754,Alger,Centre,Energie,Spa,1989,10.0,21547122.0,0.0,18.2,C,No,Yes,2
+DZ-0756,SARL commerce Oran 755,Oran,Ouest,commerce,SARL,1999,23.0,237092078.0,0.7,20.2,B,No,Yes,6
+DZ-0757,SARL pharmaceutique Setif 756,Setif,Est,pharmaceutique,Sarl,2018,14.0,13710956.0,4.3,26.6,D,No,Yes,7
+DZ-0758,SPA services Annaba 757,Annaba,Est,services,SPA,2009,76.0,434420767.0,0.6,22.4,B,No,Yes,8
+DZ-0759,EURL AGROALIMENTAIRE Tlemcen 758,Tlemcen,Ouest,AGROALIMENTAIRE,EURL,1988,44.0,67685463.0,0.7,23.4,C,No,Yes,6
+DZ-0760,SARL SERVICES Oran 759,Oran,Ouest,SERVICES,SARL ,2023,474.0,187276994.0,0.3,18.0,B,No,Yes,8
+DZ-0761,SARL services Alger 760,Alger,Centre,services,SARL ,1993,8.0,10584071.0,3.1,26.5,B,No,No,7
+DZ-0762,SARL Commerce Boumerdes 761,Boumerdes,Centre,Commerce,SARL,2012,25.0,127068062.0,0.2,46.1,A,Yes,No,2
+DZ-0763,EURL agroalimentaire Blida 762,Blida,Centre,agroalimentaire,EURL ,2010,5.0,13061422.0,1.0,8.9,C,No,Yes,6
+DZ-0764,SARL services Skikda 763,Skikda,Est,services,SARL,1981,2.0,5480507.0,0.8,12.5,C,Yes,No,9
+DZ-0765,SARL Agroalimentaire Alger 764,Alger,Centre,Agroalimentaire,sarl,2004,54.0,309908377.0,2.0,21.7,C,No,Yes,6
+DZ-0766,SNC BTP / CONSTRUCTION Annaba 765,Annaba,Est,BTP / CONSTRUCTION,snc,1993,42.0,36346213.0,3.3,32.0,B,No,Yes,4
+DZ-0767,SARL Industrie Oran 766,Oran,Ouest,Industrie,SARL,2023,10.0,8547802.0,1.9,36.6,A,No,No,7
+DZ-0768,SARL SERVICES Tlemcen 767,Tlemcen,Ouest,SERVICES,Sarl,1999,27.0,8752535.0,6.7,34.1,D,No,Yes,3
+DZ-0769,SARL BTP / Construction Tipaza 768,Tipaza,Centre,BTP / Construction ,SARL ,1990,12.0,47993316.0,7.6,16.3,C,No,Yes,5
+DZ-0770,EURL btp / construction Oran 769,Oran,Ouest,btp / construction,EURL,2021,14.0,43533648.0,1.1,26.3,C,Yes,Yes,1
+DZ-0771,SARL Services Alger 770,Alger,Centre,Services,sarl,2014,17.0,60152079.0,3.8,21.7,C,No,Yes,3
+DZ-0772,SARL COMMERCE Oran 771,Oran,Ouest,COMMERCE,Sarl,1982,9.0,6926156.0,3.4,23.1,C,No,Yes,8
+DZ-0773,SPA COMMERCE Alger 772,Alger,Centre,COMMERCE,spa,1992,11.0,6043514.0,5.6,30.4,B,No,Yes,9
+DZ-0774,SARL Pharmaceutique Tizi Ouzou 773,Tizi Ouzou,Centre,Pharmaceutique,sarl,2002,12.0,8278828.0,1.5,13.4,C,No,Yes,9
+DZ-0775,SARL COMMERCE Oran 774,Oran,Ouest,COMMERCE,Sarl,1990,39.0,36965804.0,1.9,27.0,B,Yes,Yes,2
+DZ-0776,SARL BTP / CONSTRUCTION Alger 775,Alger,Centre,BTP / CONSTRUCTION,SARL,1993,1.0,6873384.0,1.3,23.9,C,No,No,4
+DZ-0777,SARL industrie Blida 776,Blida,Centre,industrie,SARL ,2016,19.0,83850026.0,4.7,30.3,C,Yes,Yes,5
+DZ-0778,SARL BTP / Construction Skikda 777,Skikda,Est,BTP / Construction,SARL ,1991,7.0,9619796.0,0.7,26.6,A,Yes,No,3
+DZ-0779,SARL btp / construction Skikda 778,Skikda,Est,btp / construction,SARL,2019,8.0,20152585.0,0.7,38.5,B,No,No,1
+DZ-0780,SARL commerce Setif 779,Setif,Est,commerce,SARL,1987,14.0,16132840.0,1.2,39.2,A,No,No,6
+DZ-0781,SARL agroalimentaire Batna 780,Batna,Est,agroalimentaire,SARL,1981,24.0,63686148.0,0.7,4.4,A,No,No,2
+DZ-0782,SPA PHARMACEUTIQUE Annaba 781,Annaba,Est,PHARMACEUTIQUE,Spa,2001,19.0,15156839.0,2.1,28.3,B,No,Yes,9
+DZ-0783,SNC SERVICES Blida 782,Blida,Centre,SERVICES,Snc,1984,8.0,28908398.0,0.4,43.7,C,No,Yes,1
+DZ-0784,EURL industrie Tipaza 783,Tipaza,Centre,industrie,EURL ,2008,54.0,54255852.0,1.0,33.5,A,No,Yes,9
+DZ-0785,SPA industrie Alger 784,Alger,Centre,industrie,Spa,2010,9.0,34002908.0,6.1,30.2,B,No,No,7
+DZ-0786,SARL Commerce Mostaganem 785,Mostaganem,Ouest,Commerce,sarl,1999,11.0,15493900.0,1.3,31.7,D,No,Yes,2
+DZ-0787,SNC Industrie Annaba 786,Annaba,Est,Industrie,Snc,1980,34.0,35830132.0,3.4,25.1,C,No,Yes,6
+DZ-0788,SARL services Tizi Ouzou 787,Tizi Ouzou,Centre,services,SARL,1998,35.0,252203141.0,0.3,30.5,B,No,Yes,8
+DZ-0789,SNC Agroalimentaire Constantine 788,Constantine,Est,Agroalimentaire,snc,1992,13.0,29695507.0,0.7,16.7,C,No,No,2
+DZ-0790,SNC services Sidi Bel Abbes 789,Sidi Bel Abbes,Ouest,services,SNC,1997,1.0,1532261.0,4.1,30.8,B,No,Yes,5
+DZ-0791,EURL agroalimentaire Alger 790,Alger,Centre,agroalimentaire,EURL ,1980,9.0,32728841.0,3.6,32.0,A,No,Yes,6
+DZ-0792,SNC Industrie Annaba 791,Annaba,Est,Industrie,SNC,2003,29.0,19683730.0,1.2,36.1,A,No,Yes,3
+DZ-0793,EURL Services Constantine 792,Constantine,Est,Services,Eurl,1999,52.0,249940786.0,7.7,29.4,A,No,No,2
+DZ-0794,SARL INDUSTRIE Setif 793,Setif,Est,INDUSTRIE,Sarl,1991,22.0,39016168.0,6.0,26.9,B,No,Yes,6
+DZ-0795,SARL AGROALIMENTAIRE Alger 794,Alger,Centre,AGROALIMENTAIRE,SARL ,2020,14.0,44888289.0,,17.2,D,No,Yes,3
+DZ-0796,EURL AGROALIMENTAIRE Tlemcen 795,Tlemcen,Ouest,AGROALIMENTAIRE,EURL,1998,306.0,175875397.0,1.4,20.5,C,No,Yes,2
+DZ-0797,SARL industrie Sidi Bel Abbes 796,Sidi Bel Abbes,Ouest,industrie,SARL ,1985,16.0,23362622.0,0.5,30.7,B,No,Yes,1
+DZ-0798,EURL Agroalimentaire Annaba 797,Annaba,Est,Agroalimentaire,EURL,2000,48.0,95521807.0,2.5,28.0,B,No,No,8
+DZ-0799,SNC Agroalimentaire Batna 798,Batna,Est,Agroalimentaire ,snc,2008,6.0,27125881.0,2.9,21.5,B,No,Yes,1
+DZ-0800,SARL agroalimentaire Mostaganem 799,Mostaganem,Ouest,agroalimentaire,Sarl,2002,7.0,23920323.0,0.3,7.7,C,No,Yes,5
+DZ-0801,EURL Pharmaceutique Batna 800,Batna,Est,Pharmaceutique,EURL ,1977,50.0,72423499.0,3.9,18.8,C,No,No,6
+DZ-0802,SPA industrie Alger 801,Alger,Centre,industrie,spa,1985,77.0,196891550.0,0.0,33.9,A,Yes,No,3
+DZ-0803,SPA BTP / Construction Annaba 802,Annaba,Est,BTP / Construction ,spa,2012,16.0,86689559.0,1.6,27.1,A,No,Yes,7
+DZ-0804,SNC BTP / Construction Annaba 803,Annaba,Est,BTP / Construction ,snc,1988,3.0,5068835.0,1.0,12.6,B,No,Yes,2
+DZ-0805,SARL btp / construction Tizi Ouzou 804,Tizi Ouzou,Centre,btp / construction,SARL,2000,20.0,30973430.0,3.4,20.6,B,No,No,7
+DZ-0806,SNC INDUSTRIE Skikda 805,Skikda,Est,INDUSTRIE,snc,2022,-1.0,13117184.0,0.9,31.7,B,No,Yes,2
+DZ-0807,EURL INDUSTRIE Sidi Bel Abbes 806,Sidi Bel Abbes,Ouest,INDUSTRIE,EURL ,1995,27.0,42822704.0,4.4,35.7,B,No,No,5
+DZ-0808,SARL agroalimentaire Mostaganem 807,Mostaganem,Ouest,agroalimentaire,sarl,2013,13.0,6409217.0,2.3,23.9,B,No,No,7
+DZ-0809,SARL Agroalimentaire Constantine 808,Constantine,Est,Agroalimentaire,SARL,2004,21.0,37998403.0,3.9,43.5,B,Yes,Yes,3
+DZ-0810,EURL Agroalimentaire Alger 809,Alger,Centre,Agroalimentaire,Eurl,1982,11.0,48081276.0,11.4,39.8,B,No,No,4
+DZ-0811,SARL INDUSTRIE Adrar 810,Adrar,Sud,INDUSTRIE,Sarl,1994,7.0,2546419.0,2.8,17.8,B,No,Yes,1
+DZ-0812,EURL INDUSTRIE Oran 811,Oran,Ouest,INDUSTRIE,eurl,2022,56.0,298034184.0,10.5,48.2,C,No,Yes,3
+DZ-0813,EURL btp / construction Alger 812,Alger,Centre,btp / construction,EURL,2006,27.0,41105741.0,0.1,28.1,D,Yes,Yes,9
+DZ-0814,SARL Agroalimentaire Mostaganem 813,Mostaganem,Ouest,Agroalimentaire ,Sarl,1996,21.0,40742835.0,1.0,9.7,C,No,No,5
+DZ-0815,EURL AGROALIMENTAIRE Tlemcen 814,Tlemcen,Ouest,AGROALIMENTAIRE,eurl,1981,14.0,18571181.0,0.3,38.8,C,Yes,Yes,8
+DZ-0816,EURL Energie Constantine 815,Constantine,Est,Energie,eurl,1983,20.0,10070720.0,0.8,22.2,B,No,Yes,2
+DZ-0817,SARL BTP / CONSTRUCTION Annaba 816,Annaba,Est,BTP / CONSTRUCTION,SARL,2019,29.0,30734750.0,4.6,16.6,C,Yes,No,3
+DZ-0818,SARL industrie Tizi Ouzou 817,Tizi Ouzou,Centre,industrie,SARL ,1975,164.0,1741120107.0,0.1,10.5,D,No,Yes,7
+DZ-0819,SARL services Alger 818,Alger,Centre,services,sarl,2003,,41251029.0,1.8,22.2,A,No,Yes,4
+DZ-0820,SARL BTP / CONSTRUCTION Boumerdes 819,Boumerdes,Centre,BTP / CONSTRUCTION,SARL ,1982,12.0,6676288.0,2.1,15.6,B,No,No,9
+DZ-0821,SPA Agroalimentaire Oran 820,Oran,Ouest,Agroalimentaire ,Spa,1978,12.0,26640401.0,2.1,19.4,C,Yes,No,7
+DZ-0822,SARL Agroalimentaire Alger 821,Alger,Centre,Agroalimentaire ,SARL ,2009,10.0,18512632.0,1.6,20.0,C,No,No,1
+DZ-0823,EURL SERVICES Boumerdes 822,Boumerdes,Centre,SERVICES,EURL,1977,20.0,30617076.0,3.9,25.1,B,Yes,No,4
+DZ-0824,SARL INDUSTRIE Tizi Ouzou 823,Tizi Ouzou,Centre,INDUSTRIE,Sarl,2019,10.0,20058097.0,0.4,27.3,B,No,Yes,6
+DZ-0825,SARL INDUSTRIE Annaba 824,Annaba,Est,INDUSTRIE,Sarl,2014,41.0,136104585.0,0.9,30.1,C,No,Yes,6
+DZ-0826,SPA services Mostaganem 825,Mostaganem,Ouest,services,Spa,1981,1.0,1239563.0,2.4,18.8,B,No,Yes,6
+DZ-0827,EURL Agroalimentaire Tipaza 826,Tipaza,Centre,Agroalimentaire ,eurl,2001,44.0,101921942.0,2.9,31.8,C,No,No,5
+DZ-0828,SARL ENERGIE Tipaza 827,Tipaza,Centre,ENERGIE,sarl,1975,33.0,148427516.0,1.3,17.8,B,Yes,Yes,3
+DZ-0829,SARL COMMERCE Skikda 828,Skikda,Est,COMMERCE,SARL ,2001,98.0,87638990.0,5.2,27.6,D,No,No,2
+DZ-0830,SARL BTP / Construction Constantine 829,Constantine,Est,BTP / Construction,Sarl,1990,64.0,19798921.0,1.3,38.0,B,No,Yes,3
+DZ-0831,SARL Energie Blida 830,Blida,Centre,Energie,Sarl,2012,12.0,40692463.0,1.3,26.7,B,No,Yes,9
+DZ-0832,EURL SERVICES Constantine 831,Constantine,Est,SERVICES,EURL,1981,57.0,837072571.0,0.1,26.1,A,No,Yes,3
+DZ-0833,SARL Services Alger 832,Alger,Centre,Services,SARL ,2018,20.0,39422550.0,2.0,24.6,A,No,Yes,3
+DZ-0834,SARL Industrie Alger 833,Alger,Centre,Industrie,SARL,1997,3.0,6991167.0,3.1,28.9,B,Yes,Yes,1
+DZ-0835,SARL COMMERCE Constantine 834,Constantine,Est,COMMERCE,SARL ,2015,29.0,45383043.0,0.3,39.9,B,No,Yes,2
+DZ-0836,SPA INDUSTRIE Tizi Ouzou 835,Tizi Ouzou,Centre,INDUSTRIE,spa,1985,12.0,84761783.0,0.9,29.6,B,No,Yes,3
+DZ-0837,SNC Agroalimentaire Mostaganem 836,Mostaganem,Ouest,Agroalimentaire ,snc,2016,25.0,46579462.0,3.8,37.6,A,No,Yes,2
+DZ-0838,SARL btp / construction Tipaza 837,Tipaza,Centre,btp / construction,SARL,2007,151.0,257886084.0,1.1,5.6,C,No,No,8
+DZ-0839,EURL PHARMACEUTIQUE Annaba 838,Annaba,Est,PHARMACEUTIQUE,EURL ,2010,31.0,127379102.0,0.7,15.4,C,No,No,6
+DZ-0840,SARL agroalimentaire Setif 839,Setif,Est,agroalimentaire,Sarl,2011,8.0,10767288.0,2.8,51.2,A,Yes,Yes,7
+DZ-0841,SARL BTP / Construction Alger 840,Alger,Centre,BTP / Construction ,sarl,2015,71.0,50370937.0,0.5,27.4,B,No,No,1
+DZ-0842,EURL BTP / Construction Setif 841,Setif,Est,BTP / Construction ,Eurl,1991,37.0,148598444.0,5.7,32.0,C,No,Yes,6
+DZ-0843,SPA BTP / Construction Alger 842,Alger,Centre,BTP / Construction ,SPA,2009,7.0,8646562.0,0.3,27.8,B,No,Yes,2
+DZ-0844,SNC services Ouargla 843,Ouargla,Sud,services,snc,2022,4.0,3634297.0,3.1,26.9,B,No,Yes,6
+DZ-0845,EURL PHARMACEUTIQUE Alger 844,Alger,Centre,PHARMACEUTIQUE,eurl,1979,8.0,85112125.0,1.7,23.8,C,No,Yes,3
+DZ-0846,SARL Agroalimentaire Tizi Ouzou 845,Tizi Ouzou,Centre,Agroalimentaire ,SARL ,2022,62.0,106564068.0,5.1,20.9,A,No,No,7
+DZ-0847,EURL Agroalimentaire Alger 846,Alger,Centre,Agroalimentaire ,EURL,2006,18.0,52997358.0,0.3,13.2,B,No,Yes,3
+DZ-0848,SARL Agroalimentaire Biskra 847,Biskra,Sud,Agroalimentaire,SARL ,1977,27.0,54814179.0,2.8,22.8,A,Yes,No,9
+DZ-0849,EURL COMMERCE Constantine 848,Constantine,Est,COMMERCE,eurl,2021,6.0,5854399.0,2.1,32.0,B,No,Yes,3
+DZ-0850,SARL INDUSTRIE Annaba 849,Annaba,Est,INDUSTRIE,SARL,2009,63.0,216842452.0,1.6,18.0,A,No,Yes,7
+DZ-0851,EURL BTP / Construction Alger 850,Alger,Centre,BTP / Construction,eurl,1988,,7650453.0,1.7,17.5,D,No,No,4
+DZ-0852,SARL commerce Skikda 851,Skikda,Est,commerce,SARL,2022,12.0,14039745.0,3.2,23.9,B,No,Yes,8
+DZ-0853,SARL COMMERCE Blida 852,Blida,Centre,COMMERCE,sarl,2005,39.0,109355425.0,6.9,29.4,A,No,Yes,2
+DZ-0854,SPA COMMERCE Tlemcen 853,Tlemcen,Ouest,COMMERCE,Spa,2005,7.0,9197682.0,0.2,41.1,B,Yes,Yes,8
+DZ-0855,SARL pharmaceutique Blida 854,Blida,Centre,pharmaceutique,Sarl,1991,48.0,39334192.0,0.0,23.7,B,No,Yes,9
+DZ-0856,SARL BTP / CONSTRUCTION Alger 855,Alger,Centre,BTP / CONSTRUCTION,SARL ,1998,9.0,6801752.0,4.1,22.1,B,No,Yes,8
+DZ-0857,SARL Industrie Alger 856,Alger,Centre,Industrie,Sarl,1997,6.0,14765536.0,0.3,26.2,B,No,Yes,6
+DZ-0858,SARL services Constantine 857,Constantine,Est,services,sarl,1992,101.0,147440575.0,10.8,27.3,A,No,Yes,1
+DZ-0859,SARL commerce Annaba 858,Annaba,Est,commerce,sarl,1988,29.0,191167209.0,2.4,28.9,B,No,Yes,7
+DZ-0860,SARL industrie Alger 859,Alger,Centre,industrie,Sarl,1989,43.0,82378384.0,2.6,40.1,B,Yes,Yes,1
+DZ-0861,SPA Industrie Oran 860,Oran,Ouest,Industrie,Spa,1989,75.0,79345753.0,0.6,31.6,A,No,Yes,7
+DZ-0862,SARL industrie Constantine 861,Constantine,Est,industrie,SARL,1980,1.0,2249580.0,0.7,37.4,C,No,Yes,2
+DZ-0863,SNC Agroalimentaire Constantine 862,Constantine,Est,Agroalimentaire ,SNC,2001,49.0,34497811.0,2.7,12.6,B,No,Yes,8
+DZ-0864,EURL services Constantine 863,Constantine,Est,services,EURL,1989,11.0,20390716.0,6.0,31.3,B,No,Yes,2
+DZ-0865,SARL Energie Tizi Ouzou 864,Tizi Ouzou,Centre,Energie,Sarl,2010,12.0,30714336.0,10.1,27.6,B,No,Yes,3
+DZ-0866,EURL pharmaceutique Annaba 865,Annaba,Est,pharmaceutique,Eurl,1982,40.0,92749911.0,0.6,21.4,B,No,Yes,3
+DZ-0867,SARL agroalimentaire Alger 866,Alger,Centre,agroalimentaire,Sarl,1989,16.0,89955770.0,0.4,18.6,D,No,Yes,1
+DZ-0868,EURL Agroalimentaire Alger 867,Alger,Centre,Agroalimentaire ,EURL,1977,47.0,744453762.0,0.1,42.2,A,No,Yes,5
+DZ-0869,SARL Agroalimentaire Tlemcen 868,Tlemcen,Ouest,Agroalimentaire,SARL ,2021,23.0,78030639.0,5.1,36.0,A,No,Yes,5
+DZ-0870,SARL INDUSTRIE Sidi Bel Abbes 869,Sidi Bel Abbes,Ouest,INDUSTRIE,sarl,1987,30.0,152737977.0,0.9,25.8,A,No,Yes,5
+DZ-0871,SPA Commerce Tipaza 870,Tipaza,Centre,Commerce,Spa,2015,14.0,212367210.0,0.0,37.5,A,No,Yes,9
+DZ-0872,SPA agroalimentaire Blida 871,Blida,Centre,agroalimentaire,spa,2008,8.0,7091879.0,,28.7,A,No,Yes,6
+DZ-0873,SPA services Setif 872,Setif,Est,services,spa,1998,11.0,24212926.0,1.0,37.8,C,No,Yes,6
+DZ-0874,SARL commerce Tizi Ouzou 873,Tizi Ouzou,Centre,commerce,sarl,2014,22.0,29759091.0,11.8,46.4,B,No,Yes,3
+DZ-0875,EURL Industrie Alger 874,Alger,Centre,Industrie,EURL ,2006,185.0,719798589.0,1.9,34.6,D,Yes,Yes,5
+DZ-0876,SARL services Alger 875,Alger,Centre,services,SARL ,2006,124.0,305535551.0,0.6,18.9,A,Yes,Yes,7
+DZ-0877,SARL services Batna 876,Batna,Est,services,SARL,2004,12.0,12362284.0,1.0,43.9,B,Yes,No,3
+DZ-0878,SARL Services Setif 877,Setif,Est,Services,SARL ,2023,26.0,52005227.0,1.0,15.6,D,No,No,2
+DZ-0879,EURL btp / construction Alger 878,Alger,Centre,btp / construction,EURL ,1987,18.0,82467097.0,0.0,16.7,C,No,No,5
+DZ-0880,SARL SERVICES Blida 879,Blida,Centre,SERVICES,SARL ,1975,28.0,19564452.0,0.4,17.8,B,Yes,No,3
+DZ-0881,SARL industrie Blida 880,Blida,Centre,industrie,sarl,2008,33.0,34574671.0,,21.4,B,No,Yes,5
+DZ-0882,SPA Commerce Setif 881,Setif,Est,Commerce,Spa,1989,44.0,40888915.0,0.3,11.3,C,No,Yes,9
+DZ-0883,SARL industrie Alger 882,Alger,Centre,industrie,SARL,2018,1.0,2574375.0,0.7,34.1,B,Yes,Yes,1
+DZ-0884,SARL Industrie Alger 883,Alger,Centre,Industrie,Sarl,1988,37.0,197911551.0,1.1,11.0,A,No,Yes,4
+DZ-0885,SARL Agroalimentaire Oran 884,Oran,Ouest,Agroalimentaire,Sarl,2003,16.0,6355309.0,3.5,25.0,C,No,Yes,5
+DZ-0886,SPA SERVICES Alger 885,Alger,Centre,SERVICES,SPA,2008,11.0,23521233.0,2.2,33.6,B,No,No,2
+DZ-0887,SARL AGROALIMENTAIRE Setif 886,Setif,Est,AGROALIMENTAIRE,Sarl,1992,59.0,55848927.0,2.9,31.1,A,No,No,2
+DZ-0888,SARL Agroalimentaire Blida 887,Blida,Centre,Agroalimentaire,Sarl,1981,123.0,545114583.0,2.1,27.9,B,No,Yes,1
+DZ-0889,SPA industrie Alger 888,Alger,Centre,industrie,SPA,2003,52.0,85298643.0,,21.5,B,No,Yes,8
+DZ-0890,SPA ENERGIE Blida 889,Blida,Centre,ENERGIE,Spa,2005,14.0,30817599.0,0.0,10.3,C,No,Yes,2
+DZ-0891,SARL agroalimentaire Skikda 890,Skikda,Est,agroalimentaire,sarl,1999,8.0,15845117.0,6.7,40.0,A,No,No,3
+DZ-0892,EURL btp / construction Oran 891,Oran,Ouest,btp / construction,Eurl,2012,1.0,4873754.0,0.3,17.3,C,No,No,2
+DZ-0893,EURL COMMERCE Oran 892,Oran,Ouest,COMMERCE,eurl,1988,30.0,306308281.0,1.3,20.3,B,No,No,4
+DZ-0894,EURL agroalimentaire Tizi Ouzou 893,Tizi Ouzou,Centre,agroalimentaire,EURL ,1982,46.0,36796347.0,3.7,24.9,B,No,Yes,1
+DZ-0895,SARL SERVICES Setif 894,Setif,Est,SERVICES,Sarl,2001,22.0,20358266.0,1.4,34.5,A,No,Yes,3
+DZ-0896,SPA INDUSTRIE Blida 895,Blida,Centre,INDUSTRIE,SPA,1976,69.0,176937094.0,7.3,42.2,C,No,Yes,5
+DZ-0897,SARL services Boumerdes 896,Boumerdes,Centre,services,SARL,1991,6.0,6191188.0,1.6,32.0,D,No,Yes,1
+DZ-0898,SARL Agroalimentaire Tlemcen 897,Tlemcen,Ouest,Agroalimentaire ,Sarl,2011,20.0,83687425.0,5.2,10.5,B,No,No,4
+DZ-0899,SARL btp / construction Alger 898,Alger,Centre,btp / construction,SARL ,1988,19.0,90398022.0,4.2,24.5,A,No,No,6
+DZ-0900,SARL COMMERCE Alger 899,Alger,Centre,COMMERCE,SARL ,1999,22.0,28170374.0,9.9,25.7,B,No,Yes,4
+DZ-0901,SARL SERVICES Blida 900,Blida,Centre,SERVICES,SARL,2004,89.0,95803191.0,6.5,38.2,C,No,Yes,7
+DZ-0902,EURL Agroalimentaire Alger 901,Alger,Centre,Agroalimentaire ,Eurl,2003,22.0,35012624.0,5.7,34.6,A,No,Yes,7
+DZ-0903,SARL industrie Alger 902,Alger,Centre,industrie,SARL ,1994,18.0,38786637.0,3.3,29.2,B,No,No,6
+DZ-0904,SARL Agroalimentaire Annaba 903,Annaba,Est,Agroalimentaire,SARL,1995,9.0,22956102.0,1.1,22.2,B,No,Yes,9
+DZ-0905,SARL industrie Tizi Ouzou 904,Tizi Ouzou,Centre,industrie,sarl,1996,106.0,34663071.0,0.3,16.2,B,No,Yes,2
+DZ-0906,SARL Agroalimentaire Tlemcen 905,Tlemcen,Ouest,Agroalimentaire,Sarl,2009,5.0,4572056.0,2.9,22.6,B,No,Yes,8
+DZ-0907,SNC PHARMACEUTIQUE Oran 906,Oran,Ouest,PHARMACEUTIQUE,snc,2011,13.0,18655842.0,9.6,33.2,A,Yes,Yes,8
+DZ-0908,SARL BTP / Construction Tipaza 907,Tipaza,Centre,BTP / Construction,sarl,1990,158.0,165586383.0,3.2,11.0,C,No,No,4
+DZ-0909,SARL BTP / Construction Blida 908,Blida,Centre,BTP / Construction ,SARL ,2023,41.0,8217727.0,6.6,24.3,B,No,Yes,6
+DZ-0910,SARL Agroalimentaire Tipaza 909,Tipaza,Centre,Agroalimentaire ,SARL ,2017,-10.0,10504937.0,4.1,23.9,B,No,Yes,6
+DZ-0911,SARL BTP / Construction Annaba 910,Annaba,Est,BTP / Construction ,SARL ,1991,25.0,17445443.0,0.4,15.1,B,No,Yes,5
+DZ-0912,SARL commerce Blida 911,Blida,Centre,commerce,Sarl,1990,9.0,16272664.0,0.7,27.2,B,No,Yes,1
+DZ-0913,EURL energie Setif 912,Setif,Est,energie,eurl,1976,23.0,32169600.0,1.0,19.2,C,No,No,3
+DZ-0914,SNC btp / construction Tizi Ouzou 913,Tizi Ouzou,Centre,btp / construction,Snc,1978,17.0,20337115.0,0.5,25.2,B,No,Yes,7
+DZ-0915,SARL BTP / Construction Annaba 914,Annaba,Est,BTP / Construction ,SARL ,1995,30.0,112493877.0,2.2,36.0,B,No,Yes,8
+DZ-0916,EURL Industrie Constantine 915,Constantine,Est,Industrie,eurl,2013,5.0,18743261.0,9.3,33.7,B,No,No,2
+DZ-0917,EURL COMMERCE Boumerdes 916,Boumerdes,Centre,COMMERCE,Eurl,2008,38.0,84945555.0,3.6,24.0,B,No,Yes,3
+DZ-0918,SPA SERVICES Sidi Bel Abbes 917,Sidi Bel Abbes,Ouest,SERVICES,Spa,2004,75.0,163706269.0,1.4,44.7,B,No,Yes,4
+DZ-0919,SARL BTP / CONSTRUCTION Oran 918,Oran,Ouest,BTP / CONSTRUCTION,SARL,1980,20.0,19983227.0,0.0,31.5,A,No,Yes,5
+DZ-0920,SARL BTP / Construction Alger 919,Alger,Centre,BTP / Construction ,Sarl,1991,50.0,54977202.0,0.9,28.2,A,No,Yes,3
+DZ-0921,SARL Industrie Tlemcen 920,Tlemcen,Ouest,Industrie,SARL ,2013,35.0,17702715.0,1.9,23.6,C,No,No,5
+DZ-0922,EURL Agroalimentaire Constantine 921,Constantine,Est,Agroalimentaire ,Eurl,1999,13.0,21090815.0,1.0,27.1,A,No,No,8
+DZ-0923,SPA Services Tlemcen 922,Tlemcen,Ouest,Services,spa,1979,8.0,29740924.0,,22.8,A,No,Yes,8
+DZ-0924,SARL BTP / Construction Oran 923,Oran,Ouest,BTP / Construction,Sarl,1979,9.0,52729651.0,1.5,21.9,C,No,Yes,2
+DZ-0925,SARL Commerce Tizi Ouzou 924,Tizi Ouzou,Centre,Commerce,SARL,1994,34.0,55424741.0,,36.2,A,Yes,Yes,6
+DZ-0926,SPA AGROALIMENTAIRE Alger 925,Alger,Centre,AGROALIMENTAIRE,spa,1990,23.0,67580449.0,6.0,24.6,B,No,Yes,4
+DZ-0927,SPA SERVICES Blida 926,Blida,Centre,SERVICES,spa,2015,100.0,20183556.0,0.3,14.3,B,No,Yes,9
+DZ-0928,SNC services Annaba 927,Annaba,Est,services,SNC,2011,59.0,82738434.0,0.1,13.9,A,Yes,No,2
+DZ-0929,EURL INDUSTRIE Setif 928,Setif,Est,INDUSTRIE,EURL ,2014,58.0,79825464.0,0.0,34.0,B,No,Yes,8
+DZ-0930,SARL Agroalimentaire Blida 929,Blida,Centre,Agroalimentaire ,sarl,1983,33.0,215709297.0,,13.2,A,No,Yes,1
+DZ-0931,EURL SERVICES Alger 930,Alger,Centre,SERVICES,EURL ,1979,9.0,24436081.0,2.7,26.1,C,No,Yes,6
+DZ-0932,EURL services Oran 931,Oran,Ouest,services,eurl,2016,35.0,103052837.0,3.3,21.9,B,No,Yes,1
+DZ-0933,SARL services Adrar 932,Adrar,Sud,services,sarl,1976,26.0,73438523.0,1.5,12.8,A,No,No,2
+DZ-0934,SARL services Constantine 933,Constantine,Est,services,SARL ,1983,7.0,14393170.0,2.9,22.4,A,No,Yes,3
+DZ-0935,EURL INDUSTRIE Alger 934,Alger,Centre,INDUSTRIE,eurl,2017,93.0,628277030.0,1.1,35.2,B,Yes,Yes,9
+DZ-0936,SARL COMMERCE Blida 935,Blida,Centre,COMMERCE,SARL ,2010,82.0,25712700.0,2.8,18.3,A,No,No,5
+DZ-0937,EURL BTP / CONSTRUCTION Alger 936,Alger,Centre,BTP / CONSTRUCTION,EURL,1996,7.0,15601513.0,0.1,24.3,B,Yes,Yes,2
+DZ-0938,EURL commerce Mostaganem 937,Mostaganem,Ouest,commerce,EURL ,1996,12.0,58746899.0,1.2,25.4,B,No,Yes,5
+DZ-0939,SNC services Alger 938,Alger,Centre,services,SNC,1996,13.0,5676439.0,3.9,16.6,C,No,Yes,5
+DZ-0940,SARL Agroalimentaire Annaba 939,Annaba,Est,Agroalimentaire ,sarl,2008,48.0,186051727.0,4.1,38.8,B,No,No,1
+DZ-0941,SARL AGROALIMENTAIRE Blida 940,Blida,Centre,AGROALIMENTAIRE,SARL ,2003,42.0,45296441.0,,9.1,C,No,No,3
+DZ-0942,EURL BTP / Construction Annaba 941,Annaba,Est,BTP / Construction ,eurl,2012,26.0,56285600.0,0.6,23.0,C,No,Yes,5
+DZ-0943,SARL COMMERCE Setif 942,Setif,Est,COMMERCE,SARL ,2020,33.0,35047683.0,0.7,41.3,A,No,Yes,9
+DZ-0944,EURL Industrie Oran 943,Oran,Ouest,Industrie,EURL,2007,6.0,25625047.0,13.9,25.9,C,No,No,1
+DZ-0945,EURL COMMERCE Blida 944,Blida,Centre,COMMERCE,EURL,1992,37.0,58248471.0,0.3,20.5,C,No,Yes,8
+DZ-0946,SARL SERVICES Alger 945,Alger,Centre,SERVICES,SARL ,1981,22.0,85812903.0,0.5,23.6,B,No,Yes,1
+DZ-0947,SARL BTP / Construction Alger 946,Alger,Centre,BTP / Construction ,SARL,1975,12.0,33705464.0,0.3,6.4,D,No,No,9
+DZ-0948,SARL Agroalimentaire Mostaganem 947,Mostaganem,Ouest,Agroalimentaire ,sarl,2007,5.0,5253494.0,1.0,26.4,B,No,Yes,6
+DZ-0949,SARL btp / construction Tlemcen 948,Tlemcen,Ouest,btp / construction,sarl,1975,25.0,74058300.0,0.6,26.2,B,No,Yes,1
+DZ-0950,SPA BTP / Construction Annaba 949,Annaba,Est,BTP / Construction ,Spa,1998,36.0,41978313.0,1.7,16.8,C,No,No,8
+DZ-0951,SPA agroalimentaire Annaba 950,Annaba,Est,agroalimentaire,SPA,1978,4.0,8348537.0,1.6,29.5,B,No,Yes,5
+DZ-0952,EURL Agroalimentaire Setif 951,Setif,Est,Agroalimentaire ,eurl,1978,25.0,38787180.0,5.8,31.6,B,No,Yes,7
+DZ-0953,EURL SERVICES Alger 952,Alger,Centre,SERVICES,EURL ,1992,28.0,114048460.0,0.1,21.5,A,No,Yes,7
+DZ-0954,SARL industrie Mostaganem 953,Mostaganem,Ouest,industrie,SARL,2001,13.0,39713716.0,1.0,37.6,C,Yes,Yes,7
+DZ-0955,SPA Energie Tizi Ouzou 954,Tizi Ouzou,Centre,Energie,spa,2017,37.0,71581032.0,2.3,21.6,C,No,Yes,6
+DZ-0956,EURL Pharmaceutique Tizi Ouzou 955,Tizi Ouzou,Centre,Pharmaceutique,EURL,2006,21.0,24057396.0,2.3,35.3,B,No,Yes,8
+DZ-0957,EURL industrie Constantine 956,Constantine,Est,industrie,EURL ,2007,33.0,23707793.0,-1.0,21.9,D,Yes,Yes,9
+DZ-0958,SPA BTP / CONSTRUCTION Alger 957,Alger,Centre,BTP / CONSTRUCTION,spa,2002,44.0,97242145.0,4.2,24.1,B,No,No,2
+DZ-0959,SARL industrie Alger 958,Alger,Centre,industrie,Sarl,2016,44.0,52606851.0,0.2,28.6,A,No,Yes,7
+DZ-0960,SPA COMMERCE Skikda 959,Skikda,Est,COMMERCE,Spa,2015,75.0,33101567.0,4.2,28.7,C,No,No,2
+DZ-0961,SARL Agroalimentaire Alger 960,Alger,Centre,Agroalimentaire,SARL,2010,36.0,24630501.0,1.7,3.0,C,No,No,6
+DZ-0962,SARL BTP / CONSTRUCTION Annaba 961,Annaba,Est,BTP / CONSTRUCTION,SARL ,1980,15.0,109206424.0,0.4,24.9,A,No,No,2
+DZ-0963,SARL COMMERCE Blida 962,Blida,Centre,COMMERCE,sarl,1990,12.0,14033046.0,5.4,31.4,A,No,Yes,6
+DZ-0964,SNC BTP / Construction Tizi Ouzou 963,Tizi Ouzou,Centre,BTP / Construction,snc,2008,8.0,37700042.0,2.6,30.4,C,Yes,No,2
+DZ-0965,SPA SERVICES Boumerdes 964,Boumerdes,Centre,SERVICES,SPA,1997,29.0,43227008.0,0.4,23.8,D,No,Yes,1
+DZ-0966,EURL Services Tipaza 965,Tipaza,Centre,Services,eurl,2016,105.0,561219391.0,0.1,35.4,B,Yes,Yes,7
+DZ-0967,EURL AGROALIMENTAIRE Batna 966,Batna,Est,AGROALIMENTAIRE,EURL ,1998,17.0,85749821.0,0.4,8.9,B,No,Yes,3
+DZ-0968,EURL BTP / Construction Boumerdes 967,Boumerdes,Centre,BTP / Construction,EURL ,2023,40.0,40968872.0,2.3,14.0,D,No,No,4
+DZ-0969,SPA BTP / Construction Annaba 968,Annaba,Est,BTP / Construction,SPA,1987,11.0,4445997.0,0.5,23.6,C,No,Yes,6
+DZ-0970,SARL Agroalimentaire Constantine 969,Constantine,Est,Agroalimentaire ,SARL ,1992,30.0,12975078.0,0.6,25.9,B,No,Yes,5
+DZ-0971,SARL AGROALIMENTAIRE Setif 970,Setif,Est,AGROALIMENTAIRE,sarl,1987,98.0,101750905.0,0.1,10.6,C,No,No,4
+DZ-0972,SARL commerce Sidi Bel Abbes 971,Sidi Bel Abbes,Ouest,commerce,SARL,2023,,467519333.0,3.2,31.9,C,No,No,9
+DZ-0973,EURL BTP / Construction Skikda 972,Skikda,Est,BTP / Construction ,eurl,2011,4.0,5710657.0,4.2,24.4,D,No,Yes,6
+DZ-0974,EURL Services Blida 973,Blida,Centre,Services,EURL ,2017,46.0,102444993.0,4.0,36.7,C,No,Yes,6
+DZ-0975,SARL BTP / CONSTRUCTION Alger 974,Alger,Centre,BTP / CONSTRUCTION,SARL,2013,48.0,269983257.0,0.3,36.7,B,No,Yes,2
+DZ-0976,SARL PHARMACEUTIQUE Blida 975,Blida,Centre,PHARMACEUTIQUE,sarl,2016,30.0,64971188.0,5.8,41.3,B,Yes,Yes,6
+DZ-0977,SPA BTP / CONSTRUCTION Annaba 976,Annaba,Est,BTP / CONSTRUCTION,Spa,1991,51.0,107450245.0,2.8,31.2,B,No,Yes,7
+DZ-0978,SARL BTP / CONSTRUCTION Alger 977,Alger,Centre,BTP / CONSTRUCTION,SARL ,1989,10.0,32629118.0,5.7,25.1,B,No,Yes,8
+DZ-0979,EURL commerce Constantine 978,Constantine,Est,commerce,eurl,1992,26.0,64959356.0,1.5,35.0,C,Yes,Yes,8
+DZ-0980,SNC commerce Annaba 979,Annaba,Est,commerce,SNC,1997,83.0,151981130.0,1.4,19.2,D,No,No,9
+DZ-0981,SARL agroalimentaire Boumerdes 980,Boumerdes,Centre,agroalimentaire,Sarl,2004,75.0,83497616.0,3.8,27.6,B,No,Yes,3
+DZ-0982,SARL Commerce Oran 981,Oran,Ouest,Commerce,SARL ,2008,45.0,95006285.0,0.2,16.4,B,No,Yes,7
+DZ-0983,EURL Services Alger 982,Alger,Centre,Services,EURL ,1978,9.0,42829789.0,1.8,16.2,B,No,No,7
+DZ-0984,SPA Services Alger 983,Alger,Centre,Services,spa,1977,8.0,65992075.0,,15.3,C,No,Yes,1
+DZ-0985,SARL Agroalimentaire Skikda 984,Skikda,Est,Agroalimentaire ,Sarl,1981,,70141545.0,4.4,33.3,B,No,Yes,8
+DZ-0986,SNC Agroalimentaire Constantine 985,Constantine,Est,Agroalimentaire ,snc,1992,30.0,108833123.0,7.8,41.7,A,No,No,4
+DZ-0987,SARL INDUSTRIE Batna 986,Batna,Est,INDUSTRIE,Sarl,2016,22.0,54126097.0,3.0,43.1,B,Yes,Yes,5
+DZ-0988,SARL services Constantine 987,Constantine,Est,services,SARL,1981,10.0,18489649.0,0.6,45.0,A,No,Yes,6
+DZ-0989,EURL BTP / Construction Blida 988,Blida,Centre,BTP / Construction,eurl,2014,40.0,119674381.0,0.1,25.8,A,No,Yes,3
+DZ-0990,SPA INDUSTRIE Oran 989,Oran,Ouest,INDUSTRIE,spa,1980,28.0,143762153.0,1.6,25.9,C,No,Yes,5
+DZ-0991,SARL Industrie Oran 990,Oran,Ouest,Industrie,SARL,1996,34.0,33173803.0,1.8,16.9,B,No,Yes,5
+DZ-0992,SPA Agroalimentaire Batna 991,Batna,Est,Agroalimentaire ,Spa,1975,47.0,29181055.0,0.7,16.8,B,No,No,1
+DZ-0993,EURL Services Blida 992,Blida,Centre,Services,EURL ,1978,,23300029.0,0.3,17.5,A,Yes,Yes,3
+DZ-0994,SARL agroalimentaire Annaba 993,Annaba,Est,agroalimentaire,SARL,2020,14.0,32880387.0,2.2,37.4,A,No,Yes,3
+DZ-0995,SARL INDUSTRIE Tipaza 994,Tipaza,Centre,INDUSTRIE,SARL ,2023,83.0,330044451.0,3.6,32.2,C,Yes,Yes,1
+DZ-0996,SPA industrie Alger 995,Alger,Centre,industrie,SPA,2017,11.0,9882628.0,12.5,27.4,B,Yes,No,7
+DZ-0997,SARL pharmaceutique Mostaganem 996,Mostaganem,Ouest,pharmaceutique,Sarl,2003,,4062012.0,,23.0,C,Yes,No,1
+DZ-0998,SARL Agroalimentaire Alger 997,Alger,Centre,Agroalimentaire,SARL ,1995,95.0,125312098.0,3.9,43.0,B,No,Yes,7
+DZ-0999,SARL agroalimentaire Ouargla 998,Ouargla,Sud,agroalimentaire,SARL,2000,13.0,22071947.0,2.4,27.4,B,No,No,4
+DZ-1000,SPA BTP / Construction Constantine 999,Constantine,Est,BTP / Construction ,spa,1988,22.0,17213830.0,10.7,38.4,B,No,No,9
+DZ-0001,SARL agroalimentaire Tipaza 0,Tipaza,Centre,agroalimentaire,sarl,2020,16.0,22816918.0,3.7,44.5,B,No,No,5
+DZ-0002,SARL Services Ouargla 1,Ouargla,Sud,Services,SARL ,1988,63.0,29995488.0,0.8,10.2,C,No,Yes,8
+DZ-0003,SPA Commerce Skikda 2,Skikda,Est,Commerce,Spa,2011,6.0,10779032.0,0.0,7.9,D,No,Yes,8
+DZ-0004,SARL industrie Annaba 3,Annaba,Est,industrie,Sarl,1992,29.0,25617811.0,2.8,24.8,D,No,No,9
+DZ-0005,SARL COMMERCE Alger 4,Alger,Centre,COMMERCE,SARL ,1998,12.0,29167656.0,9.0,46.2,B,No,Yes,2
+DZ-0006,EURL industrie Alger 5,Alger,Centre,industrie,Eurl,1988,22.0,105640593.0,2.3,26.4,A,No,Yes,3
+DZ-0007,SARL industrie Alger 6,Alger,Centre,industrie,SARL,2008,,4047329.0,0.3,24.8,A,No,Yes,1
+DZ-0008,EURL COMMERCE Tlemcen 7,Tlemcen,Ouest,COMMERCE,EURL ,1986,6.0,8591002.0,1.0,16.3,A,No,No,4
+DZ-0009,SARL Agroalimentaire Annaba 8,Annaba,Est,Agroalimentaire ,sarl,1996,38.0,108194895.0,5.1,23.4,A,No,Yes,5
+DZ-0010,SARL services Batna 9,Batna,Est,services,SARL ,1980,23.0,7951054.0,0.7,30.7,A,No,No,1
+DZ-0011,SARL agroalimentaire Alger 10,Alger,Centre,agroalimentaire,SARL,2010,48.0,277189875.0,2.3,26.0,B,No,Yes,8
+DZ-0012,SARL energie Ouargla 11,Ouargla,Sud,energie,SARL,2019,59.0,158529471.0,1.3,31.6,B,No,Yes,2
+DZ-0013,SPA PHARMACEUTIQUE Oran 12,Oran,Ouest,PHARMACEUTIQUE,SPA,2010,94.0,443347764.0,0.6,6.4,C,No,No,1
+DZ-0014,SARL Agroalimentaire Blida 13,Blida,Centre,Agroalimentaire ,SARL,1996,28.0,35358388.0,4.2,41.2,A,Yes,No,2
+DZ-0015,SARL Industrie Alger 14,Alger,Centre,Industrie,SARL,1988,99.0,137682826.0,3.4,29.2,C,No,Yes,5
+DZ-0016,SARL Pharmaceutique Alger 15,Alger,Centre,Pharmaceutique,sarl,1990,8.0,13945849.0,2.7,9.7,C,No,No,9
+DZ-0017,SARL Agroalimentaire Boumerdes 16,Boumerdes,Centre,Agroalimentaire ,Sarl,2010,67.0,734910924.0,0.7,34.2,B,Yes,Yes,9
+DZ-0018,SPA SERVICES Constantine 17,Constantine,Est,SERVICES,SPA,1999,41.0,233351476.0,0.3,20.0,D,No,Yes,2
+DZ-0019,SARL Pharmaceutique Constantine 18,Constantine,Est,Pharmaceutique,SARL,2006,32.0,70534610.0,2.1,27.1,A,No,Yes,2
+DZ-0020,EURL agroalimentaire Boumerdes 19,Boumerdes,Centre,agroalimentaire,EURL ,2007,40.0,97211626.0,2.0,7.5,A,No,Yes,3
