@@ -1,6 +1,4 @@
 import pandas as pd
-import matplotlib
-matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 data = {
@@ -41,5 +39,4 @@ city_counts.plot(kind='bar')
 plt.title("Patients per City (Neurology)")
 plt.ylabel("Count")
 plt.tight_layout()
-plt.savefig("tutorial4/neurology_city_bar.png")
-plt.close()
+plt.show()

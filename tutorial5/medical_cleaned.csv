@@ -1,0 +1,11 @@
+PatientID,Age,BloodPressure,Cholesterol,Gender,Diagnosis
+P001,25.0,120.0,200.0,Female,Diabetes
+P002,52.5,130.0,180.0,Male,Healthy
+P003,65.0,122.0,250.0,Male,Diabetes
+P004,50.0,110.0,190.0,Female,Healthy
+P005,80.0,200.0,300.0,Male,Hypertension
+P006,52.5,95.0,180.0,Female,Healthy
+P007,45.0,125.0,210.0,Female,Diabetes
+P008,38.0,118.0,210.0,Female,Healthy
+P009,52.5,122.0,220.0,Female,Healthy
+P010,55.0,210.0,350.0,Male,Hypertension

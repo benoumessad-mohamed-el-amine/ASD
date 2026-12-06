@@ -1,6 +1,4 @@
 import numpy as np
-import matplotlib
-matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 np.random.seed(101)
@@ -35,8 +33,7 @@ plt.title("Average Grades per Module")
 plt.xlabel("Module")
 plt.ylabel("Average Grade")
 plt.tight_layout()
-plt.savefig("tutorial4/avg_grades.png")
-plt.close()
+plt.show()
 
 plt.figure()
 plt.boxplot(grades_of_students, tick_labels=modules)
@@ -44,8 +41,7 @@ plt.title("Grade Distribution per Module")
 plt.xlabel("Module")
 plt.ylabel("Grade")
 plt.tight_layout()
-plt.savefig("tutorial4/boxplot_grades.png")
-plt.close()
+plt.show()
 
 all_above_15 = np.where(grades_of_students.min(axis=1) > 15)[0]
 print("Students with all grades > 15:", all_above_15)

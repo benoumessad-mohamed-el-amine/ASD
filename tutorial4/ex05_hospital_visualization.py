@@ -1,7 +1,5 @@
 import pandas as pd
 import numpy as np
-import matplotlib
-matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import seaborn as sns
 
@@ -21,8 +19,7 @@ ax.set_xlabel('City')
 ax.set_ylabel('Total Cost')
 ax.set_title('Total Cost per City')
 ax.bar_label(bars)
-plt.savefig('tutorial4/matplotlib_q1_total_cost.png')
-plt.close()
+plt.show()
 
 mean_val = df['Satisfaction'].mean()
 median_val = df['Satisfaction'].median()
@@ -34,8 +31,7 @@ ax.set_xlabel('Satisfaction')
 ax.set_ylabel('Frequency')
 ax.set_title('Satisfaction Distribution')
 ax.legend()
-plt.savefig('tutorial4/matplotlib_q2_satisfaction_hist.png')
-plt.close()
+plt.show()
 
 fig, ax = plt.subplots()
 colors = ['red' if x == 'Yes' else 'blue' for x in df['HighCost']]
@@ -43,8 +39,7 @@ ax.scatter(df['Satisfaction'], df['TotalCost'], c=colors)
 ax.set_xlabel('Satisfaction')
 ax.set_ylabel('TotalCost')
 ax.set_title('Cost vs Satisfaction')
-plt.savefig('tutorial4/matplotlib_q3_scatter.png')
-plt.close()
+plt.show()
 
 fig, axes = plt.subplots(1, 3, sharey=True, figsize=(12, 4))
 cities = ['Alger', 'Annaba', 'Oran']
@@ -55,38 +50,32 @@ for i, city in enumerate(cities):
     axes[i].set_ylim(0, 5)
 fig.suptitle('Average Satisfaction per Department by City')
 plt.tight_layout()
-plt.savefig('tutorial4/matplotlib_q4_subplots_city.png')
-plt.close()
+plt.show()
 
 plt.figure()
 sns.barplot(data=df, x='City', y='TotalCost', hue='Department', estimator='mean')
 plt.title('Average TotalCost by City')
-plt.savefig('tutorial4/seaborn_q1_city_performance.png')
-plt.close()
+plt.show()
 
 plt.figure()
 sns.barplot(data=df, x='Department', y='DailyCost', hue='City')
 plt.title('Average DailyCost by Department')
-plt.savefig('tutorial4/seaborn_q2_barplot.png')
-plt.close()
+plt.show()
 
 plt.figure()
 sns.stripplot(data=df, x='Department', y='DailyCost', hue='City', jitter=True, dodge=True)
 plt.title('DailyCost by Department (Stripplot)')
-plt.savefig('tutorial4/seaborn_q2_stripplot.png')
-plt.close()
+plt.show()
 
 plt.figure()
 sns.boxplot(data=df, x='City', y='RiskScore')
 plt.title('RiskScore Boxplot')
-plt.savefig('tutorial4/seaborn_q3_boxplot.png')
-plt.close()
+plt.show()
 
 plt.figure()
 sns.violinplot(data=df, x='City', y='RiskScore')
 plt.title('RiskScore Violinplot')
-plt.savefig('tutorial4/seaborn_q3_violinplot.png')
-plt.close()
+plt.show()
 
 fig, axes = plt.subplots(2, 2, figsize=(10, 8))
 sns.barplot(data=df, x='City', y='Satisfaction', estimator='mean', ax=axes[0, 0])
@@ -103,5 +92,4 @@ axes[1, 1].set_title('Readmissions per City')
 
 fig.suptitle('Hospital Risk and Satisfaction Overview')
 plt.tight_layout()
-plt.savefig('tutorial4/seaborn_q4_combined_dashboard.png')
-plt.close()
+plt.show()
